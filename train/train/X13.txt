@@ -1,0 +1,31 @@
+Bài 13 – Thực hành tổng hợp: Hoàn thiện bài trình chiếu (tóm lược gọn)
+Mục tiêu
+•	Biết thêm hiệu ứng động (Animations/Transitions) vào bài trình chiếu một cách hợp lí.
+•	Tổng hợp, sắp xếp để hoàn thiện bài thuyết trình.
+1) Hiệu ứng động là gì?
+•	Cách đối tượng (văn bản, hình ảnh, biểu đồ…) xuất hiện/biến mất/nhấn mạnh trên trang chiếu và cách chuyển trang.
+•	Dùng đúng mức giúp bài thuyết trình sinh động, thu hút, dễ theo dõi.
+Hai nhóm chính
+•	Hiệu ứng cho đối tượng (Animations): xuất hiện, nhấn mạnh, thoát, di chuyển đường đi.
+•	Hiệu ứng chuyển trang (Transitions): cách trang này chuyển sang trang kế.
+Nguyên tắc dùng hợp lí
+•	Trình bày đơn giản, nhất quán; tránh lòe loẹt.
+•	Chỉ áp dụng một kiểu chuyển trang cho toàn bài là tốt nhất.
+•	Lọc hiệu ứng: tự hỏi “hiệu ứng này có giúp người xem hiểu nội dung không?”.
+•	Chỉ thêm âm thanh ngắn, cần thiết (nếu dùng).
+2) Cách tạo hiệu ứng (PowerPoint minh họa)
+a) Cho đối tượng
+1.	Chọn đối tượng → mở thẻ Animations.
+2.	Chọn kiểu hiệu ứng (Appear, Fade, Fly In, …).
+3.	Dùng Effect Options để đổi hướng; Duration/Delay để chỉnh thời lượng, độ trễ.
+4.	Xem thử bằng Preview.
+b) Chuyển trang chiếu
+1.	Chọn thumbnail trang → thẻ Transitions.
+2.	Chọn kiểu chuyển trang → Effect Options (nếu có), đặt Sound, Duration (nếu cần).
+3.	Apply To All nếu muốn áp dụng cho toàn bộ.
+3) Hoàn thiện bài trình chiếu
+•	Xem lại bố cục và nội dung: đủ ý, đúng chính tả, thống nhất phông và màu.
+•	Sắp xếp thứ tự trang hợp lí; bỏ hiệu ứng dư thừa.
+•	Nếu cần, thêm khung văn bản, ghi chú, hình ảnh minh họa ngắn gọn.
+•	Lưu kết quả làm việc.
+Kết quả mong đợi: Bài trình chiếu dự án Trường học xanh đã có hiệu ứng vừa phải, nhấn ý quan trọng, chuyển trang mạch lạc, trình bày rõ ràng – sẵn sàng thuyết trình.

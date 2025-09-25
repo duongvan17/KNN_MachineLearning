@@ -1,0 +1,39 @@
+Bài 16 – Thuật toán sắp xếp 
+1) Khái niệm chung
+•	Sắp xếp là đưa các phần tử về thứ tự mong muốn (thường tăng dần).
+•	Sắp xếp giúp tìm kiếm nhanh hơn, dễ quan sát và xử lí dữ liệu.
+•	Có nhiều cách sắp xếp; bài học tập trung vào nổi bọt (Bubble Sort) và chọn (Selection Sort).
+________________________________________
+2) Thuật toán sắp xếp nổi bọt (Bubble Sort)
+Ý tưởng:
+•	Lặp nhiều lần, mỗi lần so sánh hai phần tử kề nhau; nếu sai thứ tự thì đổi chỗ.
+•	Sau mỗi vòng lặp, phần tử “lớn nhất” còn lại sẽ trôi dần về cuối dãy (giống “bọt nổi”).
+Các bước tự nhiên:
+1.	Từ đầu dãy, duyệt từng cặp kề nhau và đổi chỗ nếu cần.
+2.	Kết thúc một lượt, phần tử cuối cùng đã đúng vị trí.
+3.	Giảm phạm vi duyệt (bỏ qua phần cuối đã đúng) và lặp lại cho đến khi không còn đổi chỗ.
+Nhận xét nhanh:
+•	Dễ hiểu, dễ cài đặt.
+•	Không hiệu quả khi dãy dài vì phải so sánh/đổi chỗ nhiều lần.
+________________________________________
+3) Thuật toán sắp xếp chọn (Selection Sort)
+Ý tưởng:
+•	Ở mỗi vị trí i (từ trái sang phải), tìm phần tử nhỏ nhất trong đoạn chưa sắp xếp, rồi đổi chỗ nó với phần tử ở vị trí i.
+•	Sau mỗi vòng, đầu dãy tăng thêm một phần tử đúng vị trí.
+Các bước tự nhiên:
+1.	Xem vị trí đầu tiên là “đang chọn”.
+2.	Tìm nhỏ nhất trong phần còn lại của dãy.
+3.	Đổi chỗ phần tử nhỏ nhất ấy với vị trí đang chọn.
+4.	Chuyển sang vị trí tiếp theo và lặp lại cho đến hết dãy.
+Nhận xét nhanh:
+•	Số lần đổi chỗ ít (mỗi vòng tối đa 1 lần), dễ thực hiện thủ công.
+•	Vẫn phải tìm kiếm tuyến tính “nhỏ nhất” nên với dãy lớn cũng không nhanh.
+________________________________________
+4) So sánh khái quát
+•	Nổi bọt: đổi chỗ nhiều, dừng sớm được khi không còn hoán đổi.
+•	Chọn: đổi chỗ ít, nhưng luôn phải tìm “nhỏ nhất” cho mỗi vị trí.
+•	Cả hai đều phù hợp minh họa tư duy thuật toán, nhưng với dữ liệu lớn cần các thuật toán sắp xếp nhanh hơn (như quicksort/mergesort – ngoài phạm vi bài).
+________________________________________
+5) Ý nghĩa của “chia bài toán thành bài toán nhỏ hơn”
+•	Trong quá trình sắp xếp, ta giảm dần phạm vi phải xử lí (đoạn cuối đã đúng ở nổi bọt; đoạn đầu đã đúng ở chọn).
+•	Tư duy “chia nhỏ” giúp đơn giản hóa vấn đề và là thói quen quan trọng khi thiết kế thuật toán.

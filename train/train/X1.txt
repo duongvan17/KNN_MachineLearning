@@ -1,0 +1,48 @@
+Bài 1 – Thiết bị vào – ra
+Mục tiêu
+•	Biết và nhận ra thiết bị vào và thiết bị ra với nhiều loại, hình dạng khác nhau.
+•	Hiểu chức năng của thiết bị vào/ra trong thu nhận, lưu trữ, xử lí và truyền thông tin.
+•	Thực hiện đúng các thao tác với thiết bị thông dụng của máy tính.
+•	Nhận biết những thao tác không đúng cách có thể gây lỗi cho thiết bị và hệ thống xử lí thông tin.
+1) Khái niệm & vai trò
+•	Thiết bị vào (Input devices): dùng để nhập dữ liệu và mệnh lệnh vào máy tính (ví dụ: bàn phím, chuột, micro, máy ảnh/webcam, máy quét).
+•	Thiết bị ra (Output devices): gửi thông tin từ máy tính ra để con người nhận biết (ví dụ: màn hình, máy chiếu, tai nghe, loa, máy in).
+•	Hệ thống còn có bộ xử lí và thiết bị lưu trữ; các thành phần phối hợp để trao đổi dữ liệu giữa máy tính và môi trường bên ngoài.
+2) Sự đa dạng của thiết bị vào – ra
+•	Cùng một thiết bị có thể có nhiều hình dạng và cách sử dụng khác nhau, phục vụ các nhu cầu khác nhau.
+•	Ví dụ tiêu biểu:
+o	Bộ điều khiển game: thiết bị vào dùng để đưa mệnh lệnh điều khiển trò chơi.
+o	Màn hình cảm ứng (touch screen): vừa ra (hiển thị) vừa vào (nhận chạm, cử chỉ).
+o	Tấm cảm ứng (touchpad): thiết bị vào nhận vị trí/sự di chuyển ngón tay (thay chuột).
+o	Bàn phím, chuột, máy quét, webcam, micro: thiết bị vào.
+o	Màn hình, máy chiếu, tai nghe, loa, máy in: thiết bị ra.
+•	Một số thiết bị vừa vào – vừa ra và còn lưu trữ/xử lí dữ liệu:
+o	Loa thông minh: chủ yếu là ra, nhưng có kết nối mạng/điện thoại, có micro nhận lệnh giọng nói và phản hồi bằng giọng nói.
+o	Máy ghi hình kĩ thuật số: thiết bị vào (ghi hình/âm thanh), đồng thời có bộ nhớ và xử lí video/ảnh đơn giản.
+3) An toàn thiết bị & kết nối đúng cách
+•	Máy tính có nhiều cổng kết nối khác nhau (âm thanh, màn hình, mạng, USB, nguồn…). Cần cắm đúng loại cổng để tránh hỏng hóc.
+o	Ví dụ:
+	Tai nghe cắm đúng cổng âm thanh ra; cắm sai có thể gây không nghe được hoặc ảnh hưởng thiết bị.
+	Cáp màn hình phải cắm vào cổng màn hình tương ứng.
+	Cổng USB dùng cho nhiều thiết bị; cắm đúng chiều, không mạnh tay để tránh cong/gãy đầu nối.
+	Dây nguồn: nên kết nối sau cùng khi mọi đầu cắm khác đã đúng; khi tháo lắp thiết bị, tắt máy/nguồn trước để an toàn.
+•	Ghi nhớ thao tác đúng – sai khi sử dụng máy tính:
+Nên làm
+•	Đọc kĩ hướng dẫn sử dụng trước khi dùng thiết bị.
+•	Giữ thiết bị khô, sạch, nơi làm việc gọn gàng, ngăn nắp.
+•	Gõ phím nhẹ nhàng, thao tác đúng chức năng.
+•	Tắt máy bằng lệnh Shut down của hệ điều hành.
+•	Ngắt nguồn/thu hồi thiết bị an toàn trước khi lau chùi hoặc tháo lắp.
+•	Đóng (lưu) tài liệu và ứng dụng trước khi tắt máy.
+Không nên làm
+•	Thao tác tùy tiện, trái hướng dẫn.
+•	Đặt đồ uống gần bàn phím/chuột/máy.
+•	Tác động lực mạnh lên bề mặt thiết bị.
+•	Ngắt điện đột ngột để tắt máy.
+•	Chạm vào phần kim loại/đầu cắm khi đang bật nguồn.
+•	Di chuyển/mang vác máy khi máy đang hoạt động.
+4) Ghi nhớ
+•	Thiết bị vào: nhập dữ liệu/mệnh lệnh vào máy tính.
+•	Thiết bị ra: gửi thông tin từ máy tính ra ngoài cho người dùng nhận biết.
+•	Thiết bị vào – ra rất đa dạng về công dụng và hình dạng; một số thiết bị có chức năng kép (vừa vào vừa ra), thậm chí lưu trữ và xử lí dữ liệu.
+•	Kết nối và sử dụng đúng cách để đảm bảo an toàn và độ bền cho thiết bị.

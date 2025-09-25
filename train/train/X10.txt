@@ -1,0 +1,43 @@
+Bài 10 – Hoàn thiện bảng tính (nội dung cô đọng, không dùng bảng)
+Mục tiêu
+•	Thực hiện các thao tác hoàn thiện bảng tính.
+•	Trình bày, định dạng và in dữ liệu.
+•	Vận dụng bảng tính để giải quyết công việc đơn giản.
+________________________________________
+1) Các thao tác hoàn thiện bảng tính
+a) Làm việc với trang tính (sheet)
+•	Tạo trang mới: nháy nút “+” cạnh tên sheet.
+•	Đổi tên: nháy đúp tên sheet → gõ tên mới.
+•	Xoá trang: nháy phải tên sheet → Delete.
+•	Chèn trang giữa các sheet: nháy phải tên sheet → Insert.
+•	Di chuyển vị trí: kéo thả tên sheet đến vị trí mong muốn.
+•	Sao chép trang: nháy phải tên sheet → Move or Copy → chọn vị trí → tích Create a copy → OK.
+b) Kẻ đường viền ô/khung
+•	Chọn vùng dữ liệu → mở Format Cells → thẻ Border → chọn kiểu nét, màu và các cạnh cần kẻ → OK.
+________________________________________
+2) In dữ liệu trong bảng tính
+•	Có thể in trang hiện thời, toàn bộ sổ hoặc vùng được bôi đen.
+•	Quy trình:
+1.	Bôi đen vùng cần in (nếu chỉ in một phần).
+2.	Mở File → Print.
+3.	Chọn máy in, số bản in, số trang, hướng giấy (dọc/ngang), khổ giấy, lề…
+4.	Xem bản xem trước rồi nháy Print.
+________________________________________
+3) Trình bày hoàn chỉnh dữ liệu dự án “Trường học xanh”
+a) Chuẩn bị
+•	Tạo sheet mới đặt tên “6. Hoàn thiện”.
+•	Sao chép nội dung từ sheet “5. Tổng kết” sang “6. Hoàn thiện” và chỉnh sửa theo yêu cầu.
+b) Định dạng dữ liệu & trình bày
+•	Cột Trung bình: hiển thị số có hai chữ số thập phân.
+•	Cột Chi phí: hiển thị số không thập phân và có phân tách hàng nghìn.
+•	Ở cột Loại cây: có thể gộp ô để nhóm theo “Cây hoa, Cây ăn quả, Cây bóng mát”.
+•	Căn giữa dữ liệu cần thiết; tô màu nền cho tiêu đề và các vùng nổi bật.
+c) Kẻ đường viền, vẽ khung
+•	Đánh dấu vùng dữ liệu chính (ví dụ A3:N25) → kẻ đường viền ngoài và khung con cho các vùng dữ liệu.
+d) Lưu tệp sau khi hoàn thiện.
+________________________________________
+Ghi nhớ
+•	Sheet có thể tạo/đổi tên/di chuyển/sao chép/xoá để tổ chức sổ tính.
+•	Border giúp bảng rõ ràng khi xem và khi in.
+•	Trước khi in, luôn chọn đúng vùng, hướng giấy, khổ giấy, lề và kiểm tra bản xem trước.
+•	Kết hợp định dạng số, gộp ô, căn lề, tô màu và kẻ khung để báo cáo gọn đẹp, dễ đọc.

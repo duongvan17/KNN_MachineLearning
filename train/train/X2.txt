@@ -1,0 +1,41 @@
+Bài 2 – Phần mềm máy tính
+1) Hệ điều hành (Operating System)
+•	Phần mềm hệ thống quản lí và điều khiển hoạt động chung của máy tính, quản lí dữ liệu, cung cấp môi trường để chạy các phần mềm ứng dụng.
+•	Chức năng chính:
+o	Quản lí thiết bị và dữ liệu của máy tính.
+o	Điều khiển giao diện người dùng, cho phép người dùng giao tiếp với máy.
+o	Cấp và quản lí môi trường/tiến trình chạy chương trình.
+o	Giám sát – phát hiện lỗi, đảm bảo hệ thống hoạt động ổn định.
+o	Hỗ trợ cài đặt, quản lí các phần mềm ứng dụng.
+•	Ví dụ hệ điều hành trên máy tính: Windows, macOS, Linux…; trên thiết bị di động: Android, iOS…
+2) Phần mềm ứng dụng (Application Software)
+•	Là các chương trình giúp người dùng thực hiện công việc cụ thể và xử lí các loại dữ liệu cụ thể.
+•	Ví dụ nhóm chức năng:
+o	Soạn thảo văn bản (MS Word, Writer…)
+o	Bảng tính (Excel, Calc…)
+o	Trình chiếu (PowerPoint, Impress…)
+o	Duyệt web (Chrome, Edge…)
+o	Vẽ, xử lí ảnh/âm thanh/video (Paint, Photoshop, Media Player…)
+o	Lập trình – học tập (Scratch, Mind Map…)
+3) Tệp và phần mở rộng (extension)
+•	Loại tệp được nhận biết nhờ phần mở rộng – các kí tự sau dấu chấm ở cuối tên tệp. Phần mở rộng cho biết phần mềm nào có thể mở tệp.
+•	Ví dụ ghép loại tệp → phần mở rộng:
+o	Tài liệu Word → .doc, .docx
+o	Bài trình bày PowerPoint → .ppt, .pptx
+o	Hình ảnh → .jpg, .png, .bmp
+o	Trang web → .htm, .html
+o	Chương trình Scratch → .sb2, .sb3
+o	Ứng dụng/chương trình → .exe, .com, .bat, .msi
+4) Phân biệt Hệ điều hành và Phần mềm ứng dụng
+•	Vai trò với phần cứng:
+o	Hệ điều hành làm việc trực tiếp với phần cứng (bàn phím, chuột, màn hình…).
+o	Ứng dụng tương tác gián tiếp qua hệ điều hành.
+•	Sự cần thiết:
+o	Hệ điều hành là bắt buộc để máy tính có thể hoạt động.
+o	Ứng dụng không bắt buộc; cài thêm theo nhu cầu.
+•	Phụ thuộc:
+o	Hệ điều hành tạo môi trường để ứng dụng chạy.
+o	Ứng dụng phụ thuộc vào hệ điều hành.
+•	Ví dụ:
+o	Hệ điều hành: Windows, Linux, macOS; Android, iOS (điện thoại/máy tính bảng).
+o	Ứng dụng: MS Word, PowerPoint, Chrome, Zalo/Gmail (dịch vụ), UnikeyNT, Paint/Photoshop, Windows Media Player…

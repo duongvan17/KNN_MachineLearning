@@ -1,0 +1,49 @@
+Bài 9 – Trình bày bảng tính (nội dung cô đọng, không dùng bảng)
+Mục tiêu
+•	Biết và thực hiện được một số định dạng dữ liệu số và trình bày trên bảng tính.
+•	Áp dụng lại các hàm cơ bản như SUM, COUNT, AVERAGE, MIN, MAX cho bài “Trường học xanh”.
+________________________________________
+1) Định dạng dữ liệu số
+•	Ý nghĩa: cùng một giá trị số có thể hiển thị theo nhiều kiểu (số thập phân, có dấu phân cách nghìn, phần trăm, ngày tháng…); chỉ cách hiển thị đổi, giá trị thật không đổi.
+•	Cách mở hộp thoại Format Cells: chọn vùng dữ liệu → thẻ Home → nhóm Number (hoặc nháy phải → Format Cells).
+a) Số thập phân / hàng nghìn
+•	Chọn Number → đặt số chữ số thập phân, bật dấu phân cách hàng nghìn nếu cần → OK.
+b) Kiểu phần trăm
+•	Ý nghĩa: hiển thị tỉ lệ a/b theo %.
+•	Thao tác: Format Cells → Percentage → chọn số chữ số thập phân → OK.
+c) Ngày tháng
+•	Dữ liệu ngày tháng là số đặc biệt (mỗi ngày là 1 đơn vị), nên cộng/trừ ngày được.
+•	Thiết lập hiển thị theo dd/mm/yyyy (kiểu Việt Nam): Format Cells → Date hoặc Custom → chọn kiểu VN trong Locale → OK.
+•	Ví dụ: “ngày 31/03/2021 – 15/03/2021 = 16 ngày”.
+________________________________________
+2) Trình bày bảng tính
+a) Chèn, xoá, ẩn/hiện hàng và cột
+•	Xoá: nháy vào tên hàng/cột → Delete.
+•	Chèn: chọn hàng/cột → Insert.
+•	Ẩn/hiện: Hide / Unhide trên hàng/cột được chọn.
+b) Gộp ô và căn giữa tiêu đề
+•	Bôi đen vùng cần gộp → Home → Alignment → Merge & Center.
+•	Lưu ý: chỉ giữ nội dung ở ô trên-trái; các ô còn lại bị xoá nội dung.
+________________________________________
+3) Tính chất của hàm (SUM, AVERAGE, COUNT, MIN, MAX)
+•	Hàm bỏ qua ô trống và ô chữ khi tính số (COUNT chỉ đếm ô có số).
+•	Kết quả đổi theo vùng đã chọn; có thể chèn thêm dữ liệu rồi sao chép công thức cho vùng khác.
+•	Dùng hàm để tính tổng, trung bình, giá trị lớn/nhỏ nhất, đếm số ô trong mỗi lớp/loại.
+________________________________________
+4) Thực hành “Tổng kết” dự án Trường học xanh (tóm tắt bước)
+1.	Tạo trang tính 5: Tổng kết trong tệp THXanh.xlsx.
+2.	Nhập/sao chép dữ liệu từ các trang trước vào trang này (tiêu đề, tổng từng lớp/loại).
+3.	Tính chi phí:
+o	Thêm cột Đơn giá.
+o	Tạo cột Chi phí = Đơn giá × Tổng số (dùng công thức, sao chép cho toàn bảng).
+4.	Định dạng:
+o	Gộp ô làm tiêu đề, căn giữa.
+o	Định dạng số, phần trăm (nếu cần), ngày tháng đúng chuẩn VN.
+o	Tô màu hàng tiêu đề, bôi đậm các ô tổng/chi phí; điều chỉnh độ rộng cột.
+5.	Lưu kết quả.
+________________________________________
+Ghi nhớ
+•	Format Cells chỉ đổi cách hiển thị, không đổi giá trị.
+•	Biết chọn đúng kiểu dữ liệu: Number (thập phân, nghìn), Percentage, Date (dd/mm/yyyy).
+•	Thành thạo chèn/xoá/ẩn/hiện hàng cột, Merge & Center để làm báo cáo gọn đẹp.
+•	Kết hợp định dạng với các hàm (SUM/AVERAGE/MIN/MAX/COUNT) để lập bảng tổng hợp nhanh, rõ ràng.

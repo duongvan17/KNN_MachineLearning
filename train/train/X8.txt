@@ -1,0 +1,43 @@
+Bài 8 – Công cụ hỗ trợ tính toán (nội dung cô đọng, không dùng bảng)
+Mục tiêu
+•	Thực hiện một số phép tính thông dụng bằng hàm (SUM, AVERAGE, MIN, MAX, COUNT…).
+•	Biết cách nhập hàm và chọn phạm vi dữ liệu (vùng ô).
+________________________________________
+1) Khái niệm “hàm” trong bảng tính
+•	Hàm là công thức đã định nghĩa sẵn để tính nhanh trên một hoặc nhiều ô.
+•	Cấu trúc chung: =TÊN_HÀM(tham_số)
+o	Tham số có thể là số lẻ, địa chỉ ô, hoặc vùng ô (ví dụ C4:C8).
+•	Cách nhập:
+1.	Nháy vào ô kết quả.
+2.	Gõ = → gõ tên hàm → mở ngoặc → kéo bôi đen vùng dữ liệu hoặc gõ địa chỉ → đóng ngoặc → Enter.
+3.	Có thể sao chép công thức/hàm sang ô khác (địa chỉ vùng tự điều chỉnh tương đối).
+Lưu ý
+•	Tên hàm không phân biệt hoa/thường.
+•	Hàm chỉ tính trên giá trị hợp lệ (ví dụ hàm số bỏ qua ô trống, văn bản).
+•	Nhiều phiên bản Excel tiếng Việt dùng dấu phẩy (,) làm dấu ngăn cách tham số.
+________________________________________
+2) Các hàm tính toán đơn giản thường dùng
+•	SUM: tính tổng. Ví dụ =SUM(C4:C8) hoặc =SUM(C4;D4;E4).
+•	AVERAGE: tính trung bình cộng. Ví dụ =AVERAGE(B2:E6).
+•	MIN: lấy giá trị nhỏ nhất trong vùng. Ví dụ =MIN(A1:B10).
+•	MAX: lấy giá trị lớn nhất trong vùng. Ví dụ =MAX(A2:A15).
+•	COUNT: đếm số ô có số trong vùng (không đếm chữ/trống). Ví dụ =COUNT(B3:E10).
+________________________________________
+3) Thực hành tiêu biểu (trên bảng “Dự kiến phân bổ cây cho các lớp”)
+•	Tổng số cây theo từng loại: đặt con trỏ ở cột tổng của mỗi hàng → nhập =SUM(C4:C8) rồi chép xuống các hàng.
+•	Trả lời câu hỏi bằng hàm:
+o	“Lớp 7B trồng bao nhiêu loại hoa?” → đếm cột của lớp 7B: dùng COUNT trên vùng số của lớp đó.
+o	“Số cây Dưa cạn lớn nhất lớp nào trồng?” → dùng MAX trên hàng “Dưa cạn”.
+o	“Số cây Hoa mười giờ ít nhất lớp nào trồng?” → dùng MIN trên hàng “Hoa mười giờ”.
+o	“Trung bình mỗi lớp trồng bao nhiêu cây?” → dùng AVERAGE trên tổng từng lớp.
+________________________________________
+4) Quy trình làm việc gợi ý
+1.	Chuẩn bị dữ liệu theo hàng (từng loại) và cột (từng lớp).
+2.	Ở ô tổng mỗi hàng/ mỗi lớp, nhập hàm phù hợp rồi kéo chép cho các hàng/cột còn lại.
+3.	Ở ô “Tổng cộng/Trung bình”, dùng hàm SUM/AVERAGE trên các ô tổng đã tính.
+4.	Định dạng: bôi đậm tiêu đề, tô màu hàng tiêu đề, căn giữa; điều chỉnh độ rộng; lưu tệp.
+________________________________________
+5) Ghi nhớ nhanh
+•	Hàm = tên + (vùng/ô/giá trị), ví dụ =SUM(B4:B9).
+•	Kéo chép để áp dụng cho nhiều hàng/cột—địa chỉ tự dịch theo vị trí.
+•	SUM (tổng), AVERAGE (trung bình), MIN/MAX (nhỏ/ lớn nhất), COUNT (đếm ô có số) là nhóm hàm căn bản nhất cần nắm.

@@ -1,0 +1,29 @@
+Bài 11 – Tạo bài trình chiếu (tóm lược, không dùng bảng)
+Mục tiêu
+•	Nêu được các chức năng cơ bản của phần mềm trình chiếu.
+•	Tạo bài báo cáo có trang tiêu đề, các trang nội dung, có cấu trúc phân cấp.
+1) Phần mềm trình chiếu – chức năng chính
+•	Soạn trang trình bày gồm văn bản, hình ảnh, âm thanh, video, biểu đồ…
+•	Trình chiếu toàn màn hình, kết hợp máy chiếu/ màn hình lớn.
+•	Thêm hiệu ứng để nội dung sinh động.
+•	Thường dùng trong: họp, thuyết trình, học tập, quảng cáo…
+2) Trang tiêu đề và trang nội dung
+•	Bài trình chiếu gồm nhiều trang; trang đầu tiên thường là tiêu đề (chủ đề, lớp/đơn vị, thời gian…).
+•	Các trang còn lại là trang nội dung, thường theo bố cục “Tiêu đề + Nội dung”.
+•	Phần mềm có mẫu bố trí (layout) để chọn nhanh kiểu trang.
+3) Cấu trúc phân cấp (gạch đầu dòng nhiều cấp)
+•	Giúp bố cục mạch lạc, dễ đọc, thể hiện ý chính → ý phụ.
+•	Mỗi ý chính là 1 dòng, dưới nó là các ý nhỏ thụt vào.
+•	Tăng/giảm cấp bằng Increase/Decrease List Level (hoặc Tab / Shift+Tab).
+4) Thực hành tạo bài trình chiếu (PowerPoint minh hoạ)
+1.	Khởi động PowerPoint → trang Title Slide → nhập chủ đề và phụ đề.
+2.	Thêm trang: New Slide → chọn Layout phù hợp.
+3.	Nhập tiêu đề và nội dung từng trang (gạch đầu dòng).
+4.	Tạo phân cấp cho mục lục/nội dung bằng Tab / Shift+Tab.
+5.	Tùy chỉnh dấu đầu dòng & số thứ tự: Home → Bullets/Numbering (đổi kiểu/kích thước/màu).
+6.	Lưu tệp (ví dụ: Truonghocsanh.pptx).
+5) Mẹo trình bày đẹp
+•	Mỗi trang chỉ 1 ý chính, 3–6 gạch đầu dòng ngắn.
+•	Dùng hình ảnh minh hoạ rõ, chữ to – tương phản tốt.
+•	Giữ thống nhất phông màu, cỡ chữ, bố cục.
+Ghi nhớ: Bài trình chiếu chuẩn gồm trang tiêu đề và các trang nội dung có cấu trúc phân cấp; sử dụng layout và bullets/numbering để soạn nhanh, trình bày rõ ràng.

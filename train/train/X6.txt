@@ -1,0 +1,43 @@
+Bài 6 – Làm quen với phần mềm bảng tính
+1) Khái niệm & khả năng cơ bản
+•	Phần mềm bảng tính: lưu trữ và trình bày dữ liệu dưới dạng bảng; thực hiện tính toán (từ đơn giản đến phức tạp), vẽ biểu đồ, lọc/sắp xếp dữ liệu.
+•	Ví dụ: Google Sheets, Microsoft Excel, LibreOffice Calc…
+2) Giao diện trang tính (worksheet)
+•	Thanh/ribbon: nhóm lệnh (Home, Insert, …).
+•	Ô nhập dữ liệu (Edit bar): nơi hiển thị/chỉnh sửa nội dung của ô đang chọn.
+•	Hộp địa chỉ: hiển thị địa chỉ ô đang chọn (ví dụ B6).
+•	Vùng nhập dữ liệu: khu vực lưới để gõ dữ liệu.
+•	Tên cột: A, B, C, … (từ trái sang phải).
+•	Tên hàng: 1, 2, 3, … (từ trên xuống).
+•	Thẻ trang tính: Sheet1, Sheet2… (chọn/cộng bớt trang).
+Giao của hàng × cột = một ô (cell). Ví dụ:
+•	Ô ở cột B, hàng 6 có địa chỉ B6.
+•	Vùng (range) là nhiều ô liền kề, ký hiệu <ô góc trên trái>:<ô góc dưới phải>. Ví dụ B4:E11.
+3) Chọn (bôi đen) đối tượng
+•	Ô: nháy chuột vào ô.
+•	Hàng: nháy tên hàng (1, 2, …).
+•	Cột: nháy tên cột (A, B, …).
+•	Vùng: kéo thả chuột từ ô đầu đến ô cuối; hoặc gõ địa chỉ vùng vào hộp tên.
+4) Nhập, chỉnh sửa dữ liệu
+•	Nhập: chọn ô → gõ từ bàn phím → Enter để kết thúc (xuống dưới) hoặc Tab (sang phải).
+•	Kiểu canh mặc định:
+o	Văn bản: canh trái.
+o	Số, ngày tháng…: canh phải.
+•	Sửa nội dung:
+o	Nháy đúp ô để sửa trực tiếp hoặc chọn ô rồi sửa trên thanh công thức → Enter.
+5) Định dạng dữ liệu (Home → Font/Alignment)
+•	Phông chữ, cỡ chữ, đậm/nghiêng/gạch chân.
+•	Màu chữ, màu nền ô.
+•	Căn lề: trái/giữa/phải; ngắt dòng trong ô.
+•	Độ rộng cột/chiều cao hàng: đưa chuột vào ranh giới tiêu đề cột/hàng rồi kéo; double-click để tự khít.
+6) Thực hành: Nhập bảng “Dự án Trường học xanh”
+•	Tạo sổ mới (Blank workbook) → Sheet1 đổi tên “1. Khảo sát”.
+•	Tạo bảng gồm các cột: STT – Địa điểm – Loại cây.
+•	Nhập dữ liệu ví dụ: “Trước lớp học / Cây hoa”, “Sân trường / Cây hoa, cây bóng mát”, …
+•	Định dạng: dòng tiêu đề đậm, tô màu nền, căn giữa; kẻ viền bảng.
+•	Điều chỉnh độ rộng cột để nhìn hết nội dung.
+•	Lưu tệp với tên gợi nhớ, ví dụ THXanh.xlsx (Ctrl+S).
+Ghi nhớ
+•	Ô được xác định bởi cột + hàng (A1, C10…); vùng ghi dạng A5:B10.
+•	Thành thạo 4 thao tác cơ bản: chọn – nhập – sửa – định dạng.
+•	Đặt tên trang, lưu tệp thường xuyên để tránh mất dữ liệu.

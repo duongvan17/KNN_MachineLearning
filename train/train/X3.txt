@@ -1,0 +1,50 @@
+Bài 3 – Quản lí dữ liệu trong máy tính
+Mục tiêu của bài
+•	Thao tác với tệp và thư mục: tạo, sao chép, di chuyển, đổi tên, xoá.
+•	Biết chương trình cũng là một loại dữ liệu được lưu trữ trong máy tính.
+•	Nêu và thực hiện các biện pháp bảo vệ dữ liệu: sao lưu, đặt mật khẩu, chống virus…
+________________________________________
+1) Tên tệp và thư mục trong máy tính
+•	Khi làm việc nhiều, số lượng tệp tăng nhanh ⇒ cần tổ chức theo thư mục để dễ tìm và truy cập.
+•	Đặt tên có ý nghĩa: dễ nhớ, gợi nội dung chứa bên trong (ví dụ: “BaiTap_Toan_01.docx”, “Anh_DaLat.jpg”).
+•	Phần mở rộng (extension) cho biết loại tệp/phần mềm mở được:
+o	Văn bản: .doc, .docx
+o	Trình chiếu: .ppt, .pptx
+o	Hình ảnh: .jpg, .png, .bmp
+o	Trang web: .htm, .html
+o	Scratch: .sb2, .sb3
+•	Chương trình cũng được lưu như tệp, thường có đuôi: .exe, .com, .bat, .msi.
+________________________________________
+2) Các biện pháp bảo vệ dữ liệu
+a) Sao lưu dữ liệu (backup)
+•	Thường xuyên sao lưu ra thiết bị ngoài (USB/thẻ nhớ, ổ cứng ngoài, đĩa quang) hoặc lưu trữ đám mây.
+•	Sao lưu giúp khôi phục khi máy hỏng, mất cắp, nhiễm virus, xoá nhầm.
+Ưu/nhược điểm tóm tắt
+•	Thẻ nhớ/USB: nhỏ gọn, tiện; nhưng dễ thất lạc, dễ lây virus, mất dữ liệu nếu rút sai cách.
+•	Đĩa quang (CD/DVD): rẻ, ít nhiễm virus; nhưng dung lượng thấp, dễ xước, cần ổ đọc/ghi.
+•	Ổ cứng ngoài: dung lượng lớn; nhưng cồng kềnh, dễ hư khi va đập/rơi.
+•	Đám mây: truy cập ở mọi nơi có Internet, sao lưu từ xa; nhưng phụ thuộc mạng, cần tin cậy dịch vụ, có nguy cơ bị tấn công.
+b) Tài khoản người dùng & mật khẩu
+•	Đặt mật khẩu cho tài khoản để ngăn truy cập trái phép (máy và dịch vụ trực tuyến).
+•	Mật khẩu mạnh:
+o	Dài ≥ 8 kí tự.
+o	Kết hợp chữ hoa, chữ thường, số, kí tự đặc biệt.
+o	Không dùng tên, ngày sinh, số điện thoại, chuỗi dễ đoán (như 12345678).
+•	Nên thay đổi định kì, không chia sẻ mật khẩu.
+c) Phần mềm chống virus
+•	Mục đích: phát hiện, ngăn chặn, diệt phần mềm độc hại (virus, sâu, trojan, gián điệp…).
+•	Có thể quét tập tin/thiết bị, quét khi tải qua Internet/email; tự cập nhật cơ sở dữ liệu.
+•	Ví dụ: Windows Defender, Avast, AVG, Avira, Bkav…
+Ghi nhớ an toàn
+•	Luôn sao lưu định kì.
+•	Quét thiết bị ngoài trước khi dùng; tháo an toàn (Safely Remove) trước khi rút.
+•	Cập nhật hệ điều hành và phần mềm chống virus.
+________________________________________
+3) Thực hành: Quản lí tệp/thư mục trên Windows
+•	Mở File Explorer (Win + E) → chọn ổ đĩa cần làm việc.
+•	Tạo thư mục: nháy phải → New → Folder → đặt tên (ví dụ DuLich, rồi tạo các thư mục con DiemDen, BanNgay, BinhMinh…).
+•	Đổi tên: nháy phải thư mục/tệp → Rename (hoặc phím F2).
+•	Di chuyển: chọn tệp/thư mục → Cut (Ctrl+X) → dán ở nơi mới (Paste – Ctrl+V), hoặc kéo thả.
+•	Sao chép: Copy (Ctrl+C) → Paste.
+•	Xoá: nháy phải → Delete (hoặc phím Delete).
+•	Với USB/ổ ngoài: dùng Safely Remove Hardware trước khi rút để tránh mất/hỏng dữ liệu.

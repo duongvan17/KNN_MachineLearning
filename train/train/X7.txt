@@ -1,0 +1,34 @@
+Bài 7 – Tính toán tự động trên bảng tính
+Mục tiêu
+•	Nhận biết kiểu dữ liệu trên bảng tính.
+•	Viết và dùng công thức để tính tự động.
+•	Hiểu quy tắc sao chép công thức (tham chiếu tương đối).
+1) Kiểu dữ liệu
+•	Văn bản: mặc định canh trái.
+•	Số, ngày/giờ: mặc định canh phải.
+•	Công thức: luôn bắt đầu bằng dấu = và trả về một giá trị.
+2) Các phép toán trong công thức
+•	Cộng: +
+•	Trừ: -
+•	Nhân: *
+•	Chia: /
+•	Lũy thừa: ^
+3) Nhập công thức
+•	Gõ công thức ngay trong ô cần tính.
+•	Nên dùng địa chỉ ô thay vì gõ số trực tiếp.
+Ví dụ: tại ô E4 tính “Tổng số” = số vị trí * số lượng mỗi vị trí → gõ =C4*D4.
+•	Khi C4 hoặc D4 đổi, kết quả ở E4 tự cập nhật.
+4) Sao chép công thức (tham chiếu tương đối)
+•	Sao chép ô chứa công thức xuống các ô dưới hoặc sang phải.
+•	Địa chỉ trong công thức tự dịch chuyển theo vị trí.
+Ví dụ: sao chép =C4*D4 xuống dòng dưới thành =C5*D5, tiếp theo =C6*D6…
+5) Thực hành nhanh – bảng “Dự kiến số lượng cây cần trồng”
+•	Tạo cột: STT, Loại cây, Vị trí, Số lượng, Tổng số.
+•	Ở E4 nhập =C4*D4, chép xuống các dòng còn lại.
+•	Tính tổng toàn bảng ở E7: =E4+E5+E6.
+•	Định dạng tiêu đề (đậm, tô màu), điều chỉnh độ rộng cột, lưu tệp.
+Ghi nhớ
+•	Công thức phải bắt đầu bằng =.
+•	Dùng địa chỉ ô để công thức tự tính lại khi dữ liệu thay đổi.
+•	Sao chép công thức giúp tính hàng loạt nhanh và chính xác nhờ tham chiếu tương đối.
+ChatGPT đã nói:

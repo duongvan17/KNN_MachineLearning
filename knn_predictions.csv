@@ -1,0 +1,634 @@
+﻿item_id,text,knn_tfidf_pred,knn_tfidf_conf,knn_emb_pred,knn_emb_conf,knn_manual_pred,knn_manual_conf,final_pred,final_conf
+1.1_co_ban,"Bậc 1 (ở trình độ cơ bản và có hướng dẫn), người học có thể:
+• Xác định được nhu cầu thông tin, tìm kiếm dữ liệu, thông tin và nội dung thông qua tìm kiếm đơn giản trong môi trường số.
+• Tìm được cách truy cập những dữ liệu, thông tin và nội dung này cũng như điều hướng giữa chúng.
+• Xác định được các chiến lược tìm kiếm đơn giản.
+
+Bậc 2 (ở trình độ cơ bản, với khả năng tự chủ và hướng dẫn phù hợp khi cần), người học có thể:
+• Xác định được nhu cầu thông tin.
+• Tìm được dữ liệu, thông tin và nội dung thông qua tìm kiếm đơn giản trong môi trường số.
+• Tìm được cách truy cập những dữ liệu, thông tin và nội dung này cũng như điều hướng giữa chúng.
+• Xác định được các chiến lược tìm kiếm đơn giản.",X14,0.3333333333333333,X14,0.3333333333333333,X7,0.6262507,X14,0.6262507
+1.1_trung_cap,"Bậc 3 (với các vấn đề đơn giản, người học có thể tự mình):
+• Giải thích được nhu cầu thông tin.
+• Thực hiện được rõ ràng và theo quy trình các tìm kiếm để tìm dữ liệu, thông tin và nội dung trong môi trường số.
+• Giải thích được cách truy cập và điều hướng các kết quả tìm kiếm.
+• Giải thích được rõ ràng và theo quy trình chiến lược tìm kiếm.
+
+Bậc 4 (dựa trên nhu cầu riêng và với các vấn đề được xác định rõ ràng và không thường xuyên), người học có thể tự mình:
+• Minh hoạ được nhu cầu thông tin.
+• Tổ chức được tìm kiếm dữ liệu, thông tin và nội dung trong môi trường số.
+• Mô tả được cách truy cập dữ liệu, thông tin và nội dung này cũng như điều hướng giữa chúng.
+• Tổ chức được các chiến lược tìm kiếm.",X14,0.3333333333333333,X14,0.3333333333333333,X7,0.65197426,X14,0.65197426
+1.1_nang_cao,"Bậc 5 (khi tự mình và hướng dẫn người khác), người học có thể:
+• Đáp ứng được nhu cầu thông tin.
+• Áp dụng được kỹ thuật tìm kiếm để lấy được dữ liệu, thông tin và nội dung trong môi trường số.
+• Chỉ cho người khác cách truy cập những dữ liệu, thông tin và nội dung này cũng như điều hướng giữa chúng.
+• Tự đề xuất được chiến lược tìm kiếm.
+
+Bậc 6 (ở trình độ nâng cao, trên cơ sở nhu cầu của chính mình và người khác, trong bối cảnh phức tạp), người học có thể:
+• Đánh giá được nhu cầu thông tin.
+• Điều chỉnh được chiến lược tìm kiếm để tìm ra dữ liệu, thông tin và nội dung phù hợp nhất trong môi trường số.
+• Giải thích được cách truy cập những dữ liệu, thông tin và nội dung thích hợp nhất và điều hướng giữa chúng.
+• Sử dụng linh hoạt và đa dạng chiến lược tìm kiếm.",X15,0.3333333333333333,X14,0.3333333333333333,X14,0.5932439,X14,0.5932439
+1.1_chuyen_sau,"Bậc 7 (ở trình độ rất chuyên sâu), người học có thể:
+• Tạo ra được các giải pháp cho các vấn đề phức tạp với định nghĩa hạn chế liên quan đến việc duyệt, tìm kiếm và lọc dữ liệu, thông tin và nội dung số.
+• Tích hợp được kiến thức của bản thân để đóng góp vào thực tiễn và tri thức đồng thời hướng dẫn người khác trong việc duyệt, tìm kiếm và lọc dữ liệu, thông tin và nội dung số.
+
+Bậc 8 (ở trình độ chuyên sâu cao nhất), người học có thể:
+• Tạo ra được các giải pháp để giải quyết các vấn đề phức tạp với nhiều yếu tố tương tác liên quan đến việc duyệt, tìm kiếm và lọc dữ liệu, thông tin và nội dung số.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực cụ thể.",X15,0.3333333333333333,X6,0.3333333333333333,X6,0.63563967,X6,0.63563967
+1.2_co_ban,"Bậc 1 (ở trình độ cơ bản và có hướng dẫn), người học có thể:
+• Phát hiện được độ tin cậy và độ chính xác của các nguồn chung của dữ liệu, thông tin và nội dung số.
+
+Bậc 2 (ở trình độ cơ bản, với khả năng tự chủ và hướng dẫn phù hợp khi cần), người học có thể:
+• Phát hiện được độ tin cậy và độ chính xác của các nguồn chung của dữ liệu, thông tin và nội dung số.",X11,0.3333333333333333,X7,0.3333333333333333,X9,0.53615195,X9,0.53615195
+1.2_trung_cap,"Bậc 3 (với các vấn đề đơn giản, người học có thể tự mình):
+• Thực hiện phân tích, so sánh, đánh giá được độ tin cậy và độ chính xác của các nguồn dữ liệu, thông tin và nội dung số đã được tổ chức rõ ràng.
+• Thực hiện phân tích, diễn giải và đánh giá được dữ liệu, thông tin và nội dung số được xác định rõ ràng.
+
+Bậc 4 (dựa trên nhu cầu riêng và với các vấn đề được xác định rõ ràng và không thường xuyên), người học có thể độc lập:
+• Thực hiện phân tích, so sánh và đánh giá được các nguồn dữ liệu, thông tin và nội dung số.
+• Thực hiện phân tích, diễn giải và đánh giá được dữ liệu, thông tin và nội dung số.",X4,0.3333333333333333,X7,0.3333333333333333,X8,0.6173031,X8,0.6173031
+1.2_nang_cao,"Bậc 5 (khi tự mình và hướng dẫn người khác), người học có thể:
+• Thực hiện đánh giá được độ tin cậy và độ tin cậy của các nguồn dữ liệu, thông tin và nội dung số.
+• Tiến hành đánh giá được các dữ liệu, thông tin và nội dung số khác nhau.
+
+Bậc 6 (ở trình độ nâng cao, trên cơ sở nhu cầu của chính mình và người khác, trong bối cảnh phức tạp), người học có thể:
+• Đánh giá có tính phê phán được độ tin cậy và độ chính xác của các nguồn dữ liệu, thông tin và nội dung số.
+• Đánh giá có tính phê phán được dữ liệu, thông tin và nội dung số.",X4,0.3333333333333333,X5,0.3333333333333333,X9,0.5268341,X9,0.5268341
+1.2_chuyen_sau,"Bậc 7 (ở trình độ rất chuyên sâu), người học có thể:
+• Tạo ra được các giải pháp cho các vấn đề phức tạp với định nghĩa hạn chế có liên quan đến việc phân tích và đánh giá độ đáng tin cậy và chính xác của các nguồn dữ liệu, thông tin và nội dung số trong môi trường số.
+• Tích hợp được sự hiểu biết của bản thân để đóng góp vào thực tiễn và kiến thức chuyên môn, đồng thời hướng dẫn người khác trong việc phân tích và đánh giá độ tin cậy và chính xác của dữ liệu, thông tin, nội dung số và nguồn của chúng.
+
+Bậc 8 (ở trình độ chuyên sâu cao nhất), người học có thể:
+• Tạo ra được các giải pháp để giải quyết các vấn đề phức tạp với nhiều yếu tố tương tác tác động liên quan đến việc phân tích và đánh giá độ đáng tin cậy và chính xác các nguồn dữ liệu, thông tin và nội dung trong môi trường số.
+• Đề xuất được những ý tưởng và quy trình mới trong lĩnh vực cụ thể.",X4,0.3333333333333333,X7,0.3333333333333333,X9,0.6298694,X9,0.6298694
+1.3_co_ban,"Bậc 1 (ở trình độ cơ bản và có hướng dẫn), người học có thể:
+• Xác định được cách tổ chức, lưu trữ và truy xuất dữ liệu, thông tin và nội dung một cách đơn giản trong môi trường số.
+• Nhận biết được nơi để sắp xếp dữ liệu, thông tin và nội dung một cách đơn giản trong môi trường có cấu trúc.
+
+Bậc 2 (ở trình độ cơ bản, với khả năng tự chủ và hướng dẫn phù hợp khi cần), người học có thể:
+• Xác định được cách tổ chức, lưu trữ và truy xuất dữ liệu, thông tin và nội dung một cách đơn giản trong môi trường số.
+• Nhận biết được nơi để sắp xếp dữ liệu, thông tin và nội dung một cách đơn giản trong môi trường có cấu trúc.",X3,0.3333333333333333,X3,0.3333333333333333,X8,0.6346933,X3,0.6346933
+1.3_trung_cap,"Bậc 3 (với các vấn đề đơn giản, người học có thể tự mình):
+• Lựa chọn được dữ liệu, thông tin và nội dung để tổ chức, lưu trữ và truy xuất chúng một cách thường xuyên trong môi trường số.
+• Sắp xếp chúng một cách trật tự trong một môi trường có cấu trúc.
+
+Bậc 4 (dựa trên nhu cầu riêng và với các vấn đề được xác định rõ ràng và không thường xuyên), người học có thể độc lập:
+• Sắp xếp được thông tin, dữ liệu, nội dung để dễ dàng lưu trữ và truy xuất.
+• Tổ chức được thông tin, dữ liệu và nội dung trong một môi trường có cấu trúc.",X11,0.3333333333333333,X3,0.3333333333333333,X6,0.64072496,X6,0.64072496
+1.3_nang_cao,"Bậc 5 (khi tự mình và hướng dẫn người khác), người học có thể:
+• Thao tác được thông tin, dữ liệu và nội dung để tổ chức, lưu trữ và truy xuất dễ dàng hơn.
+• Triển khai được việc tổ chức và sắp xếp dữ liệu, thông tin và nội dung trong môi trường có cấu trúc.
+
+Bậc 6 (ở trình độ nâng cao, trên cơ sở nhu cầu của chính mình và người khác, trong bối cảnh phức tạp), người học có thể:
+• Điều chỉnh được việc quản lý thông tin, dữ liệu và nội dung để chúng được tổ chức và sắp xếp trong môi trường có cấu trúc phù hợp nhất.
+• Điều chỉnh được thông tin, dữ liệu và nội dung để chúng được tổ chức và sắp xếp trong môi trường có cấu trúc phù hợp nhất.",X11,0.3333333333333333,X3,0.3333333333333333,X5,0.61308455,X5,0.61308455
+1.3_chuyen_sau,"Bậc 7 (ở trình độ rất chuyên sâu), người học có thể:
+• Tạo ra được giải pháp cho các vấn đề phức tạp có liên quan đến việc quản lý dữ liệu, thông tin và nội dung để tổ chức, lưu trữ và truy xuất chúng trong môi trường số có cấu trúc.
+• Tích hợp được sự hiểu biết của bản thân để đóng góp vào thực tiễn và kiến thức chuyên môn, đồng thời hướng dẫn người khác quản lý dữ liệu, thông tin và nội dung số trong môi trường số có cấu trúc.
+
+Bậc 8 (ở trình độ chuyên sâu cao nhất), người học có thể:
+• Tạo ra được các giải pháp giải quyết các vấn đề phức tạp với nhiều yếu tố tương tác liên quan đến việc quản lý dữ liệu, thông tin và nội dung để tổ chức, lưu trữ và truy xuất chúng trong môi trường số có cấu trúc.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực cụ thể.
+
+2. GIAO TIẾP VÀ HỢP TÁC
+Tương tác, giao tiếp và hợp tác thông qua công nghệ số đồng thời nhận thức rõ được sự đa dạng về văn hoá và thế hệ. Tham gia và đóng góp cho xã hội thông qua các dịch vụ công và tư và thực hiện quyền công dân. Quản lý danh tính số và danh tiếng cá nhân.",X11,0.3333333333333333,X3,0.3333333333333333,X3,0.6116206,X3,0.6116206
+2.1_co_ban,"Bậc 1:
+• Lựa chọn được các công nghệ số đơn giản để tương tác; và
+• Xác định được các phương tiện giao tiếp đơn giản thích hợp cho một bối cảnh cụ thể.
+
+Bậc 2:
+• Lựa chọn được các công nghệ số đơn giản để tương tác; và
+• Xác định được các phương tiện giao tiếp đơn giản thích hợp cho một bối cảnh cụ thể.",X10,0.3333333333333333,X1,0.3333333333333333,X7,0.5769164,X7,0.5769164
+2.1_trung_cap,"Bậc 3:
+• Thực hiện được các tương tác được xác định rõ ràng và thường xuyên với các công nghệ số; và
+• Lựa chọn được các phương tiện giao tiếp số phù hợp được xác định rõ ràng và phù hợp với quy trình cho một bối cảnh cụ thể.
+
+Bậc 4 (độc lập):
+• Lựa chọn được nhiều công nghệ số để tương tác; và
+• Lựa chọn được nhiều phương tiện giao tiếp số phù hợp cho một bối cảnh cụ thể.",X10,0.3333333333333333,X1,0.3333333333333333,X5,0.57224447,X5,0.57224447
+2.1_nang_cao,"Bậc 5:
+• Sử dụng được nhiều công nghệ số để tương tác;
+• Chỉ được cho người khác thấy phương tiện giao tiếp số nào thích hợp nhất cho một bối cảnh cụ thể.
+
+Bậc 6:
+• Thích nghi được với nhiều công nghệ số để có sự tương tác phù hợp nhất; và
+• Thích nghi được các phương tiện giao tiếp phù hợp nhất cho một bối cảnh cụ thể.",X4,0.3333333333333333,X4,0.3333333333333333,X4,0.5983345,X4,0.5983345
+2.1_chuyen_sau,"Bậc 7:
+• Tạo ra được các giải pháp cho các vấn đề phức tạp, liên quan đến tương tác thông qua công nghệ số và phương tiện giao tiếp số.
+• Tích hợp được kiến thức của bản thân để đóng góp vào thực tiễn và kiến thức chuyên môn, đồng thời hướng dẫn những người khác tương tác thông qua công nghệ số.
+
+Bậc 8:
+• Tạo ra được giải pháp giải quyết các vấn đề phức tạp với nhiều yếu tố tương tác gắn liền với sự tương tác thông qua công nghệ số và phương tiện giao tiếp số.
+• Đề xuất được những ý tưởng và quy trình mới trong lĩnh vực cụ thể.",X4,0.3333333333333333,X1,0.3333333333333333,X1,0.58665925,X1,0.58665925
+2.2_co_ban,"Bậc 1:
+• Nhận biết được các công nghệ số đơn giản, phù hợp để chia sẻ dữ liệu, thông tin và nội dung số.
+• Nhận biết được tham chiếu và ghi chú nguồn cơ bản.
+
+Bậc 2:
+• Nhận biết được các công nghệ số đơn giản, phù hợp để chia sẻ dữ liệu, thông tin và nội dung số.
+• Nhận biết được tham chiếu và ghi chú nguồn cơ bản.",X4,0.3333333333333333,X1,0.3333333333333333,X8,0.6779041,X8,0.6779041
+2.2_trung_cap,"Bậc 3:
+• Lựa chọn và xác định rõ các công nghệ số phù hợp để trao đổi dữ liệu, thông tin và nội dung số.
+• Giải thích vai trò là người trung gian để chia sẻ thông tin và xác định rõ nội dung thông qua các công nghệ số.
+• Minh hoạ rõ ràng và thường xuyên các phương pháp tham chiếu và ghi chú nguồn.
+
+Bậc 4 (độc lập):
+• Vận dụng được các công nghệ số phù hợp để chia sẻ dữ liệu, thông tin và nội dung số.
+• Giải thích được cách đóng vai trò trung gian để chia sẻ thông tin và nội dung thông qua công nghệ số.
+• Áp dụng được các phương pháp tham chiếu và ghi chú nguồn.",X11,0.3333333333333333,X1,0.3333333333333333,X8,0.6517416,X8,0.6517416
+2.2_nang_cao,"Bậc 5:
+• Chia sẻ dữ liệu, thông tin và nội dung số thông qua nhiều công cụ số phù hợp.
+• Hướng dẫn người khác cách đóng vai trò trung gian để chia sẻ thông tin và nội dung thông qua công nghệ số.
+• Áp dụng được nhiều phương pháp tham chiếu và ghi nguồn khác nhau.
+
+Bậc 6:
+• Đánh giá được công nghệ số phù hợp nhất để chia sẻ thông tin và nội dung.
+• Thích ứng được vai trò trung gian của mình.
+• Thay đổi được cách sử dụng các phương pháp tham chiếu và ghi chú phù hợp hơn.",X11,0.3333333333333333,X3,0.3333333333333333,X5,0.6376619,X5,0.6376619
+2.2_chuyen_sau,"Bậc 7:
+• Tạo ra được giải pháp cho các vấn đề phức tạp liên quan đến việc chia sẻ thông qua công nghệ số.
+• Tích hợp kiến thức để đóng góp vào thực tiễn và hướng dẫn người khác chia sẻ thông qua công nghệ số.
+
+Bậc 8:
+• Tạo ra được giải pháp giải quyết các vấn đề phức tạp với nhiều yếu tố tương tác liên quan đến việc tham gia quyền công dân thông qua công nghệ số.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực cụ thể.",X4,0.3333333333333333,X1,0.3333333333333333,X13,0.6058288,X13,0.6058288
+2.3_co_ban,"Bậc 1:
+• Xác định được các dịch vụ số đơn giản để có thể tham gia vào xã hội.
+• Nhận biết được các công nghệ số đơn giản, phù hợp để nâng cao năng lực cho bản thân và tham gia vào xã hội với tư cách là một công dân.
+
+Bậc 2:
+• Xác định được các dịch vụ số đơn giản để có thể tham gia vào xã hội.
+• Nhận biết được các công nghệ số đơn giản, phù hợp để nâng cao năng lực cho bản thân và tham gia vào xã hội với tư cách là một công dân.",X4,0.3333333333333333,X7,0.3333333333333333,X7,0.53880256,X7,0.53880256
+2.3_trung_cap,"Bậc 3:
+• Lựa chọn được các dịch vụ số được xác định rõ ràng và phổ biến để tham gia vào xã hội.
+• Xác định được các công nghệ số rõ ràng và thích hợp để tự mình trang bị và tham gia vào xã hội như một công dân.
+
+Bậc 4 (độc lập):
+• Lựa chọn được các dịch vụ số để tham gia vào xã hội.
+• Thảo luận về các công nghệ số phù hợp để nâng cao năng lực của bản thân và tham gia vào xã hội với tư cách là một công dân.",X4,0.3333333333333333,X1,0.3333333333333333,X8,0.5174664,X8,0.5174664
+2.3_nang_cao,"Bậc 5:
+• Đề xuất được các dịch vụ số khác nhau để tham gia vào xã hội.
+• Sử dụng được công nghệ số thích hợp để tự mình trang bị và tham gia vào xã hội như một công dân.
+
+Bậc 6:
+• Thay đổi được việc sử dụng các dịch vụ số phù hợp nhất để tham gia vào xã hội.
+• Thay đổi được cách sử dụng các công nghệ số phù hợp nhất để nâng cao năng lực của bản thân và tham gia vào xã hội.",X1,0.3333333333333333,X5,0.3333333333333333,X9,0.5252431,X9,0.5252431
+2.3_chuyen_sau,"Bậc 7:
+• Tạo ra được giải pháp cho các vấn đề phức tạp liên quan đến việc tham gia quyền công dân thông qua công nghệ số.
+• Tích hợp kiến thức để đóng góp vào thực tiễn và hướng dẫn người khác tham gia vào quyền công dân thông qua công nghệ số.
+
+Bậc 8:
+• Tạo ra được giải pháp giải quyết các vấn đề phức tạp với nhiều yếu tố tương tác liên quan đến việc tham gia quyền công dân thông qua công nghệ số.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực cụ thể.",X4,0.3333333333333333,X1,0.3333333333333333,X1,0.57470983,X1,0.57470983
+2.4_co_ban,"Bậc 1:
+• Chọn được những công cụ và công nghệ số đơn giản cho các quá trình hợp tác.
+
+Bậc 2:
+• Chọn được những công cụ và công nghệ số đơn giản cho các quá trình hợp tác.",X10,0.3333333333333333,X1,0.3333333333333333,X1,0.5879348,X1,0.5879348
+2.4_trung_cap,"Bậc 3:
+• Lựa chọn được các công cụ và công nghệ số được xác định rõ ràng và thường xuyên cho các quá trình hợp tác.
+
+Bậc 4 (độc lập):
+• Lựa chọn được các công cụ và công nghệ số cho các quá trình hợp tác.",X10,0.3333333333333333,X1,0.3333333333333333,X8,0.6201711,X8,0.6201711
+2.4_nang_cao,"Bậc 5:
+• Đề xuất được các công cụ và công nghệ số khác nhau cho các quá trình hợp tác.
+
+Bậc 6:
+• Thay đổi cách sử dụng các công cụ và công nghệ số phù hợp nhất cho các quá trình hợp tác.
+• Chọn được các công cụ và công nghệ số thích hợp nhất để cùng xây dựng và tạo ra dữ liệu, tài nguyên và kiến thức.",X7,0.3333333333333333,X1,0.3333333333333333,X8,0.6150176,X8,0.6150176
+2.4_chuyen_sau,"Bậc 7:
+• Thay đổi cách sử dụng các công cụ và công nghệ số phù hợp nhất cho các quá trình hợp tác.
+• Chọn được các công cụ và công nghệ số thích hợp nhất để cùng xây dựng và tạo ra dữ liệu, tài nguyên và kiến thức.
+
+Bậc 8:
+• Tạo ra được các giải pháp giải quyết các vấn đề phức tạp với nhiều yếu tố tương tác liên quan đến việc sử dụng các quy trình hợp tác và xây dựng, đồng sáng tạo dữ liệu, tài nguyên và kiến thức thông qua các công cụ và công nghệ số.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực cụ thể.",X10,0.3333333333333333,X1,0.3333333333333333,X3,0.63368064,X3,0.63368064
+2.5_co_ban,"Bậc 1:
+• Phân biệt được chuẩn mực hành vi đơn giản và biết cách sử dụng công nghệ số và tương tác trong môi trường số.
+• Chọn được các phương thức và chiến lược giao tiếp đơn giản phù hợp trong môi trường số.
+• Phân biệt được các khía cạnh đơn giản của sự đa dạng về văn hoá và thế hệ cần được tính đến trong môi trường số.
+
+Bậc 2:
+• Phân biệt được các chuẩn mực hành vi đơn giản và biết cách sử dụng công nghệ số và tương tác trong môi trường số.
+• Chọn được các phương thức và chiến lược giao tiếp đơn giản phù hợp trong môi trường số.
+• Phân biệt được các khía cạnh đơn giản của sự đa dạng về văn hoá và thế hệ cần xem xét trong môi trường số.",X2,0.3333333333333333,X1,0.3333333333333333,X5,0.55000705,X5,0.55000705
+2.5_trung_cap,"Bậc 3:
+• Làm rõ được các chuẩn mực và bí quyết hành vi thông thường và được xác định rõ ràng trong khi sử dụng công nghệ số và tương tác trong môi trường số.
+• Thể hiện được các chiến lược giao tiếp thường xuyên và xác định rõ ràng phương thức giao tiếp phù hợp trong môi trường số.
+• Mô tả các khía cạnh đa dạng về văn hoá và thế hệ được xác định rõ ràng và thông thường cần xem xét trong môi trường số.
+
+Bậc 4 (độc lập):
+• Thảo luận về các chuẩn mực hành vi và cách sử dụng công nghệ số và tương tác trong môi trường số.
+• Thảo luận các chiến lược giao tiếp phù hợp trong môi trường số.
+• Thảo luận các khía cạnh đa dạng về văn hoá và thế hệ cần xem xét trong môi trường số.
+
+
+[Tiếp theo 2.5. QUY TẮC ỨNG XỬ TRÊN MẠNG]",X2,0.3333333333333333,X1,0.3333333333333333,X13,0.55411893,X13,0.55411893
+2.5_nang_cao,"Bậc 5 (khi tự mình và hướng dẫn người khác), người học có thể:
+• Áp dụng được các chuẩn mực hành vi và bí quyết, cách khác nhau khi sử dụng công nghệ số và tương tác trong môi trường số.
+• Áp dụng được các chiến lược giao tiếp khác nhau trong môi trường số một cách phù hợp.
+• Áp dụng được các khía cạnh đa dạng về văn hóa và thế hệ khác nhau để xem xét trong môi trường số.
+
+Bậc 6 (ở trình độ nâng cao, trên cơ sở nhu cầu của chính mình và người khác, trong bối cảnh phức tạp), người học có thể:
+• Điều chỉnh các chuẩn mực hành vi và cách phù hợp nhất khi sử dụng công nghệ số và tương tác trong môi trường số.
+• Điều chỉnh được các chiến lược giao tiếp phù hợp nhất trong môi trường số.
+• Áp dụng được các khía cạnh đa dạng về văn hóa và thế hệ khác nhau trong môi trường số.",X2,0.3333333333333333,X13,0.3333333333333333,X13,0.5435671,X13,0.5435671
+2.5_chuyen_sau,"Bậc 7 (ở trình độ rất chuyên sâu), người học có thể:
+• Tạo ra các giải pháp cho các vấn đề phức tạp có liên quan đến nghi thức số tôn trọng các đối tượng khác nhau và sự đa dạng về văn hóa và thế hệ.
+• Tích hợp được kiến thức của bản thân để đóng góp vào kiến thức và thực tiễn nghề nghiệp cũng như hướng dẫn người khác giao tiếp trong môi trường số.
+
+Bậc 8 (ở trình độ chuyên sâu cao nhất), người học có thể:
+• Tạo ra được các giải pháp để giải quyết các vấn đề phức tạp với nhiều yếu tố tương tác liên quan đến nghi thức số, tôn trọng các đối tượng khác nhau và sự đa dạng về văn hóa và thế hệ.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực này.",X13,0.3333333333333333,X13,0.3333333333333333,X9,0.54961675,X13,0.54961675
+2.6_co_ban,"Bậc 1:
+• Xác định được danh tính số,
+• Mô tả được những cách đơn giản để bảo vệ danh tiếng trực tuyến của bản thân,
+• Nhận biết được dữ liệu đơn giản do mình tạo ra thông qua các công cụ, môi trường hoặc dịch vụ số.
+
+Bậc 2:
+• Xác định được danh tính số,
+• Mô tả được những cách đơn giản để bảo vệ danh tiếng trực tuyến của bản thân,
+• Nhận biết được dữ liệu đơn giản do mình tạo ra thông qua các công cụ, môi trường hoặc dịch vụ số.",X14,0.3333333333333333,X3,0.3333333333333333,X3,0.5227014,X3,0.5227014
+2.6_trung_cap,"Bậc 3:
+• Phân biệt được một loạt các danh tính số thông thường và được xác định rõ ràng,
+• Giải thích được những cách được xác định rõ ràng và thường xuyên để bảo vệ danh tiếng trực tuyến của bản thân,
+• Mô tả dữ liệu được xác định rõ ràng mà bạn thường xuyên thu được thông qua các công cụ, môi trường hoặc dịch vụ số.
+
+Bậc 4 (độc lập):
+• Hiển thị được nhiều danh tính số cụ thể,
+• Thảo luận những cách cụ thể để bảo vệ danh tiếng trực tuyến của bản thân,
+• Thao tác dữ liệu cá nhân tạo ra thông qua các công cụ, môi trường hoặc dịch vụ số.",X10,0.3333333333333333,X3,0.3333333333333333,X5,0.5589367,X5,0.5589367
+2.6_nang_cao,"Bậc 5:
+• Sử dụng được nhiều danh tính số khác nhau,
+• Áp dụng được các cách khác nhau để bảo vệ danh tính trực tuyến của bản thân,
+• Sử dụng được dữ liệu tạo ra thông qua công cụ, môi trường và một số dịch vụ số.
+
+Bậc 6:
+• Phân biệt được nhiều danh tính số,
+• Giải thích được các cách thích hợp hơn để bảo vệ danh tiếng của bản thân,
+• Thay đổi được dữ liệu được tạo ra thông qua một số công cụ, môi trường và dịch vụ.",X1,0.3333333333333333,X5,0.3333333333333333,X7,0.5742186,X7,0.5742186
+2.6_chuyen_sau,"Bậc 7:
+• Tạo ra được các giải pháp cho các vấn đề phức tạp liên quan đến quản lý danh tính số và bảo vệ danh tiếng trực tuyến của mọi người.
+• Tích hợp được kiến thức của bản thân để đóng góp vào kiến thức và thực hành chuyên môn cũng như hướng dẫn người khác quản lý danh tính số.
+
+Bậc 8:
+• Tạo ra được các giải pháp giải quyết các vấn đề phức tạp với nhiều yếu tố tương tác liên quan đến quản lý danh tính số và bảo vệ danh tiếng trực tuyến của mọi người.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực này.
+
+3. SÁNG TẠO NỘI DUNG SỐ
+Tạo lập và biên tập được nội dung số; cải tiến và kết hợp được thông tin và nội dung vào vốn tri thức sẵn có; hiểu hệ thống giấy phép và bản quyền liên quan. Biết cách đưa ra các hướng dẫn có thể hiểu cho hệ thống máy tính.",X14,0.3333333333333333,X5,0.3333333333333333,X8,0.59163827,X8,0.59163827
+3.1_co_ban,"Bậc 1:
+• Xác định được các cách tạo và chỉnh sửa nội dung đơn giản ở các định dạng đơn giản,
+• Chọn được cách thể hiện bản thân thông qua việc tạo ra các phương tiện số đơn giản.
+
+Bậc 2:
+• Xác định được các cách tạo và chỉnh sửa nội dung đơn giản ở các định dạng đơn giản,
+• Chọn được cách thể hiện bản thân thông qua việc tạo ra các phương tiện số đơn giản.",X10,0.3333333333333333,X10,0.3333333333333333,X11,0.6456712,X10,0.6456712
+3.1_trung_cap,"Bậc 3:
+• Chỉ ra được cách tạo và chỉnh sửa nội dung có khái niệm cụ thể và mang tính phổ thông bằng những định dạng rõ ràng, phổ biến,
+• Thể hiện được bản thân thông qua việc tạo ra các phương tiện số thông thường và được xác định rõ ràng.
+
+Bậc 4 (độc lập):
+• Chỉ ra được cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau,
+• Thể hiện được bản thân thông qua việc tạo ra các phương tiện số.",X1,0.3333333333333333,X10,0.3333333333333333,X6,0.59664255,X6,0.59664255
+3.1_nang_cao,"Bậc 5:
+• Áp dụng được các cách tạo và chỉnh sửa nội dung ở các định dạng khác nhau,
+• Chỉ ra được những cách thể hiện bản thân thông qua việc tạo ra các phương tiện số.
+
+Bậc 6:
+• Thay đổi được nội dung bằng các định dạng phù hợp nhất,
+• Điều chỉnh được cách thể hiện bản thân thông qua việc tạo ra các phương tiện số phù hợp nhất.",X10,0.3333333333333333,X10,0.3333333333333333,X10,0.6327611,X10,0.6327611
+3.1_chuyen_sau,"Bậc 7:
+• Tạo ra được giải pháp cho các vấn đề phức tạp ở một số khía cạnh liên quan đến việc tạo, chỉnh sửa nội dung ở các định dạng khác nhau, và tự thể hiện bản thân thông qua các phương tiện số.
+• Tích hợp được kiến thức để đóng góp vào kiến thức và thực hành nghề nghiệp cũng như hướng dẫn người khác phát triển nội dung.
+
+Bậc 8:
+• Tạo ra được giải pháp giải quyết các vấn đề phức tạp, có nhiều yếu tố ảnh hưởng lẫn nhau, liên quan đến việc tạo, sáng lọc, cải tiến và tích hợp nội dung, thông tin mới vào kiến thức hiện có để tạo ra kiến thức mới, độc đáo.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực cụ thể.",X11,0.3333333333333333,X10,0.3333333333333333,X10,0.59627664,X10,0.59627664
+3.2_co_ban,"Bậc 1:
+• Chọn được các cách sửa đổi, tinh chỉnh, cải thiện và tích hợp các mục đơn giản có nội dung và thông tin mới để tạo ra những nội dung và thông tin mới và độc đáo.
+
+Bậc 2:
+• Chọn được các cách sửa đổi, tinh chỉnh, cải thiện và tích hợp các mục đơn giản có nội dung và thông tin mới để tạo ra những nội dung và thông tin mới và độc đáo.",X10,0.3333333333333333,X10,0.3333333333333333,X13,0.59595364,X10,0.59595364
+3.2_trung_cap,"Bậc 3:
+• Giải thích được các cách sửa đổi, tinh chỉnh, cải thiện, cải thiện và tích hợp các mục nội dung và thông tin mới được xác định rõ ràng để tạo ra những nội dung và thông tin mới và độc đáo.
+
+Bậc 4 (độc lập):
+• Thảo luận các cách sửa đổi, tinh chỉnh, cải thiện và tích hợp nội dung và thông tin mới để tạo ra những nội dung và thông tin mới và độc đáo.",X12,0.3333333333333333,X10,0.3333333333333333,X10,0.5783219,X10,0.5783219
+3.2_nang_cao,"Bậc 5:
+• Làm việc với các mục nội dung và thông tin mới khác nhau, sửa đổi, tinh chỉnh, cải thiện và tích hợp chúng để tạo ra những mục mới và độc đáo.
+
+Bậc 6:
+• Đánh giá những cách phù hợp nhất để sửa đổi, sàng lọc, cải thiện và tích hợp các mục nội dung và thông tin cụ thể để tạo ra những nội dung và thông tin mới và độc đáo.",X12,0.3333333333333333,X10,0.3333333333333333,X10,0.61575466,X10,0.61575466
+3.2_chuyen_sau,"Bậc 7:
+• Tạo ra được giải pháp cho các vấn đề phức tạp ở một số khía cạnh liên quan đến việc sửa đổi, tinh chỉnh, cải thiện và tích hợp nội dung và thông tin mới vào kiến thức hiện có để tạo ra những kiến thức mới và độc đáo.
+• Tích hợp được kiến thức để đóng góp vào kiến thức và thực hành nghề nghiệp, đồng thời hướng dẫn người khác tích hợp và xây dựng lại nội dung.
+
+Bậc 8:
+• Tạo ra được giải pháp giải quyết các vấn đề phức tạp, có nhiều yếu tố ảnh hưởng lẫn nhau, liên quan đến sửa đổi, sàng lọc, cải tiến và tích hợp nội dung, thông tin mới vào kiến thức hiện có để tạo ra kiến thức mới, độc đáo.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực cụ thể.",X1,0.3333333333333333,X10,0.3333333333333333,X11,0.5610785,X11,0.5610785
+3.3_co_ban,"Bậc 1:
+• Xác định được các quy tắc đơn giản về bản quyền và giấy phép áp dụng cho dữ liệu, thông tin và nội dung số.
+
+Bậc 2:
+• Xác định được các quy tắc đơn giản về bản quyền và giấy phép áp dụng cho dữ liệu, thông tin và nội dung số.",X4,0.3333333333333333,X3,0.3333333333333333,X3,0.5422823,X3,0.5422823
+3.3_trung_cap,"Bậc 3:
+• Chỉ ra được các quy tắc thông thường và được xác định rõ ràng về bản quyền và giấy phép áp dụng cho dữ liệu, thông tin và nội dung số.
+
+Bậc 4 (độc lập):
+• Thảo luận các quy tắc về bản quyền và giấy phép áp dụng cho thông tin và nội dung số.",X4,0.3333333333333333,X3,0.3333333333333333,X8,0.53981,X8,0.53981
+3.3_nang_cao,"Bậc 5:
+• Áp dụng được các quy định khác nhau về bản quyền và giấy phép cho dữ liệu, thông tin và nội dung số.
+
+Bậc 6:
+• Chọn được các quy tắc phù hợp nhất để áp dụng bản quyền và giấy phép cho dữ liệu, thông tin và nội dung số.",X4,0.3333333333333333,X3,0.3333333333333333,X7,0.5078823,X7,0.5078823
+3.3_chuyen_sau,"Bậc 7:
+• Tạo ra được các giải pháp cho các vấn đề phức tạp ở một số khía cạnh liên quan đến việc áp dụng bản quyền và giấy phép cho dữ liệu, thông tin và nội dung số.
+• Tích hợp được kiến thức của bản thân để đóng góp vào kiến thức và thực hành chuyên môn cũng như hướng dẫn người khác áp dụng bản quyền và giấy phép.
+
+Bậc 8:
+• Tạo ra được các giải pháp giải quyết các vấn đề phức tạp, có nhiều yếu tố ảnh hưởng lẫn nhau, liên quan đến việc áp dụng bản quyền, giấy phép đối với dữ liệu, thông tin và nội dung số.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực cụ thể.",X10,0.3333333333333333,X6,0.3333333333333333,X7,0.5609343,X7,0.5609343
+3.4_co_ban,"Bậc 1:
+• Liệt kê được các hướng dẫn đơn giản để hệ thống máy tính giải quyết một vấn đề đơn giản hoặc thực hiện một nhiệm vụ đơn giản.
+
+Bậc 2:
+• Liệt kê được các hướng dẫn đơn giản để hệ thống máy tính giải quyết một vấn đề đơn giản hoặc thực hiện một nhiệm vụ đơn giản.",X1,0.3333333333333333,X10,0.3333333333333333,X3,0.6288766,X3,0.6288766
+3.4_trung_cap,"Bậc 3:
+• Liệt kê được các hướng dẫn thông thường và được xác định rõ ràng cho một hệ thống máy tính để giải quyết các vấn đề thường ngày hoặc thực hiện các tác vụ thường ngày.
+
+Bậc 4 (độc lập):
+• Liệt kê được các hướng dẫn cho một hệ thống máy tính để giải quyết một vấn đề nhất định hoặc thực hiện một nhiệm vụ cụ thể.",X1,0.3333333333333333,X2,0.3333333333333333,X7,0.66405815,X7,0.66405815
+3.4_nang_cao,"Bậc 5:
+• Tự thao tác được bằng các hướng dẫn dành cho hệ thống máy tính để giải quyết một vấn đề khác hoặc thực hiện các nhiệm vụ khác nhau.
+
+Bậc 6:
+• Xác định được các hướng dẫn thích hợp nhất cho hệ thống máy tính để giải quyết một vấn đề nhất định và thực hiện các nhiệm vụ cụ thể.",X1,0.3333333333333333,X1,0.3333333333333333,X1,0.6250319,X1,0.6250319
+3.4_chuyen_sau,"Bậc 7:
+• Tạo ra được các giải pháp cho các vấn đề phức tạp, ở một số khía cạnh, liên quan đến việc lập kế hoạch và phát triển các hướng dẫn cho hệ thống máy tính và thực hiện một nhiệm vụ bằng hệ thống máy tính.
+• Tích hợp được kiến thức để đóng góp vào kiến thức và thực hành nghề nghiệp cũng như hướng dẫn người khác lập trình.
+
+Bậc 8:
+• Tạo ra được giải pháp giải quyết các vấn đề phức tạp, có nhiều yếu tố tác động, liên quan đến việc lập kế hoạch và phát triển các hướng dẫn cho hệ thống máy tính và thực hiện một nhiệm vụ cụ thể bằng hệ thống máy tính.
+• Đề xuất được những ý tưởng và quy trình mới cho lĩnh vực cụ thể.
+
+4. AN TOÀN
+Bảo vệ được các thiết bị, nội dung, dữ liệu cá nhân và quyền riêng tư trong môi trường số. Bảo vệ sức khỏe thể chất và tinh thần; nhận biết tác động của công nghệ số đến xã hội; nhận thức về tác động môi trường của công nghệ số và việc sử dụng công nghệ số.",X1,0.3333333333333333,X11,0.3333333333333333,X7,0.6048316,X7,0.6048316
+4.1_co_ban,"Bậc 1:
+• Nhận biết được cách bảo vệ thiết bị và nội dung số một cách đơn giản, và
+• Phân biệt được rủi ro và mối đe dọa đơn giản trong môi trường số,
+• Chọn lựa được các biện pháp an toàn và bảo mật đơn giản, và
+• Nhận biết được những cách thức đơn giản để quan tâm đến mức độ tin cậy và quyền riêng tư.
+
+Bậc 2:
+• Nhận biết được cách bảo vệ thiết bị và nội dung số một cách đơn giản, và
+• Phân biệt được rủi ro và mối đe dọa đơn giản trong môi trường số,
+• Tuân theo được các biện pháp an toàn và bảo mật đơn giản.
+• Nhận biết được những cách thức đơn giản để quan tâm đến mức độ tin cậy và quyền riêng tư.",X1,0.3333333333333333,X1,0.3333333333333333,X3,0.552037,X1,0.552037
+4.1_trung_cap,"Bậc 3:
+• Chỉ ra được những cách thức cơ bản và phổ biến để bảo vệ thiết bị và nội dung số,
+• Phân biệt được những rủi ro và mối đe dọa cơ bản và phổ biến trong môi trường số, và
+• Chọn lựa được các biện pháp an toàn và bảo mật rõ ràng và thường xuyên.
+
+Bậc 4 (độc lập):
+• Thiết lập được những cách thức bảo vệ thiết bị và nội dung số, và
+• Phân biệt được rủi ro và mối đe dọa trong môi trường số,
+• Chọn lựa được các biện pháp an toàn và bảo mật,
+• Giải thích được các cách thức để quan tâm đến mức độ tin cậy và quyền riêng tư.",X1,0.3333333333333333,X1,0.3333333333333333,X13,0.5349296,X1,0.5349296
+4.1_nang_cao,"Bậc 5:
+• Áp dụng được các cách khác nhau để bảo vệ thiết bị và nội dung số, và
+• Nhận thức được sự đa dạng của các rủi ro và mối đe dọa trong môi trường số,
+• Áp dụng được các biện pháp an toàn và bảo mật,
+• Sử dụng được các cách thức khác nhau để quan tâm đến mức độ tin cậy và quyền riêng tư.
+
+Bậc 6:
+• Chọn lựa được cách bảo vệ phù hợp nhất cho thiết bị và nội dung số, và
+• Phân biệt được rủi ro và mối đe dọa trong môi trường số,
+• Chọn lựa được các biện pháp an toàn và bảo mật phù hợp nhất,
+• Đánh giá được các biện pháp để quan tâm đến mức độ tin cậy và quyền riêng tư một cách phù hợp nhất.",X1,0.3333333333333333,X1,0.3333333333333333,X6,0.55268306,X1,0.55268306
+4.1_chuyen_sau,"Bậc 7:
+• Thiết lập được các giải pháp cho những vấn đề mới và phức tạp liên quan đến việc bảo vệ thiết bị và nội dung số, quản lý rủi ro và mối đe dọa, áp dụng các biện pháp an toàn và bảo mật, và bảo đảm mức độ tin cậy và quyền riêng tư trong môi trường số.
+• Tích hợp được kiến thức của bản thân để góp phần tạo nên các nội dung lý thuyết cũng như thực hành mang tính chuyên nghiệp, hướng dẫn người khác trong việc bảo vệ thiết bị.
+
+Bậc 8:
+• Tạo ra được giải pháp cho các vấn đề phức tạp với nhiều yếu tố tác động, liên quan đến việc bảo vệ thiết bị và nội dung số, quản lý rủi ro và mối đe dọa, áp dụng các biện pháp an toàn và bảo mật, và bảo đảm mức độ tin cậy và quyền riêng tư trong môi trường số.
+• Đề xuất được ý tưởng và quy trình mới cho lĩnh vực cụ thể.",X1,0.3333333333333333,X1,0.3333333333333333,X11,0.5766997,X1,0.5766997
+4.2_co_ban,"Bậc 1:
+• Lựa chọn được những cách thức đơn giản để bảo vệ dữ liệu cá nhân và quyền riêng tư trong môi trường số,
+• Nhận biết được các cách sử dụng và chia sẻ thông tin định danh cá nhân một cách an toàn, có khả năng bảo vệ bản thân và người khác.
+• Nhận diện được các tuyên bố cơ bản trong chính sách quyền riêng tư về cách sử dụng dữ liệu cá nhân trong dịch vụ số.
+
+Bậc 2:
+• Lựa chọn được những cách thức đơn giản để bảo vệ dữ liệu cá nhân và quyền riêng tư trong môi trường số,
+• Nhận biết được các cách sử dụng và chia sẻ thông tin định danh cá nhân một cách an toàn, có khả năng bảo vệ bản thân và người khác.
+• Nhận diện được các tuyên bố cơ bản trong chính sách quyền riêng tư về cách sử dụng dữ liệu cá nhân trong dịch vụ số.
+
+
+[Tiếp theo 4.2. BẢO VỆ DỮ LIỆU CÁ NHÂN VÀ QUYỀN RIÊNG TƯ]",X3,0.3333333333333333,X1,0.3333333333333333,X1,0.5030834,X1,0.5030834
+4.2_trung_cap,"Bậc 3:
+• Giải thích được các cách thức cơ bản và phổ biến để bảo vệ dữ liệu cá nhân và quyền riêng tư trong môi trường số, và
+• Giải thích được các cách thức cơ bản và phổ biến để sử dụng và chia sẻ thông tin định danh cá nhân một cách an toàn.
+• Chỉ ra được các tuyên bố cơ bản và phổ biến trong chính sách quyền riêng tư về cách sử dụng dữ liệu cá nhân trong các dịch vụ số.
+
+Bậc 4 (độc lập):
+• Thảo luận về cách bảo vệ dữ liệu cá nhân và quyền riêng tư trong môi trường số,
+• Thảo luận về cách sử dụng và chia sẻ thông tin định danh cá nhân một cách an toàn,
+• Chỉ ra được các tuyên bố trong chính sách quyền riêng tư về cách sử dụng dữ liệu cá nhân trong các dịch vụ số.",X3,0.3333333333333333,X1,0.3333333333333333,X1,0.5325594,X1,0.5325594
+4.2_nang_cao,"Bậc 5:
+• Áp dụng được các cách thức khác nhau để bảo vệ dữ liệu cá nhân và quyền riêng tư trong môi trường số,
+• Áp dụng được các cách thức đặc thù để chia sẻ dữ liệu cá nhân một cách an toàn,
+• Giải thích được các tuyên bố trong chính sách quyền riêng tư về cách sử dụng dữ liệu cá nhân.
+
+Bậc 6:
+• Chọn lựa cách thức phù hợp nhất để bảo vệ dữ liệu cá nhân và quyền riêng tư trong môi trường số,
+• Đánh giá cách thức phù hợp nhất để sử dụng và chia sẻ thông tin định danh cá nhân,
+• Đánh giá mức độ phù hợp của các tuyên bố trong chính sách quyền riêng tư về cách sử dụng dữ liệu cá nhân.",X4,0.3333333333333333,X3,0.3333333333333333,X6,0.5238156,X6,0.5238156
+4.2_chuyen_sau,"Bậc 7:
+• Thiết lập được các giải pháp cho các vấn đề mới và phức tạp liên quan đến việc bảo vệ dữ liệu cá nhân và quyền riêng tư trong môi trường số.
+• Tích hợp kiến thức để góp phần tạo nên các nội dung lý thuyết lẫn thực hành mang tính chuyên nghiệp, hướng dẫn người khác bảo vệ dữ liệu cá nhân và quyền riêng tư.
+
+Bậc 8:
+• Thiết lập được các giải pháp cho các vấn đề phức tạp với nhiều yếu tố tương tác liên quan đến việc bảo vệ dữ liệu cá nhân và quyền riêng tư trong môi trường số,
+• Đề xuất được ý tưởng và quy trình mới cho lĩnh vực cụ thể.",X10,0.3333333333333333,X3,0.3333333333333333,X6,0.58062357,X6,0.58062357
+4.3_co_ban,"Bậc 1:
+• Phân biệt được các cách thức đơn giản để tránh rủi ro và đe dọa đến sức khỏe thể chất và tinh thần khi sử dụng công nghệ số.
+• Lựa chọn được những cách thức đơn giản để bảo vệ bản thân khỏi nguy cơ trong môi trường số.
+• Nhận biết được những công nghệ số đơn giản giúp tăng cường thịnh vượng xã hội và sự hòa hợp trong xã hội.
+
+Bậc 2:
+• Như bậc 1, với khả năng tự chủ hơn.",X3,0.3333333333333333,X1,0.3333333333333333,X8,0.48329607,X8,0.48329607
+4.3_trung_cap,"Bậc 3:
+• Giải thích được những cách thức cơ bản và phổ biến để tránh rủi ro và đe dọa đối với sức khỏe thể chất và tinh thần khi sử dụng công nghệ số.
+• Lựa chọn được các cách thức cơ bản và phổ biến để bảo vệ bản thân khỏi nguy cơ trong môi trường số.
+• Chỉ ra được những công nghệ số cơ bản và phổ biến giúp tăng cường thịnh vượng xã hội và sự hòa hợp trong xã hội.
+
+Bậc 4 (độc lập):
+• Giải thích được cách thức để tránh những rủi ro liên quan đến việc sử dụng công nghệ số đối với sức khỏe thể chất và tinh thần.
+• Lựa chọn cách thức bảo vệ bản thân và người khác khỏi nguy cơ trong môi trường số.
+• Thảo luận về những công nghệ số giúp tăng cường thịnh vượng xã hội và sự hòa hợp.",X5,0.3333333333333333,X1,0.3333333333333333,X5,0.49815825,X5,0.49815825
+4.3_nang_cao,"Bậc 5:
+• Trình bày được các cách thức khác nhau để tránh rủi ro và đe dọa đến sức khỏe thể chất và tinh thần khi sử dụng công nghệ số.
+• Áp dụng được các cách thức khác nhau để bảo vệ bản thân và người khác khỏi nguy cơ trong môi trường số.
+• Trình bày được các công nghệ số khác nhau giúp tăng cường thịnh vượng xã hội và sự hòa hợp.
+
+Bậc 6:
+• Phân biệt được cách thức phù hợp nhất để tránh rủi ro và đe dọa.
+• Vận dụng được cách thức phù hợp nhất để bảo vệ bản thân và người khác khỏi nguy cơ.
+• Linh hoạt sử dụng những công nghệ số giúp tăng cường thịnh vượng xã hội và sự hòa hợp.",X5,0.3333333333333333,X1,0.3333333333333333,X8,0.5150706,X8,0.5150706
+4.3_chuyen_sau,"Bậc 7:
+• Thiết lập giải pháp cho những vấn đề mới và phức tạp liên quan đến việc tránh rủi ro và đe dọa đối với sức khỏe khi sử dụng công nghệ số; bảo vệ bản thân và người khác; công nghệ số giúp thịnh vượng xã hội và hòa hợp.
+• Tích hợp kiến thức để hướng dẫn người khác bảo vệ sức khỏe.
+
+Bậc 8:
+• Thiết lập giải pháp cho các vấn đề phức tạp với nhiều yếu tố tương tác; đề xuất ý tưởng và quy trình mới.",X1,0.3333333333333333,X1,0.3333333333333333,X7,0.5541819,X1,0.5541819
+4.4_co_ban,Bậc 1–2: Nhận biết được tác động cơ bản của công nghệ số và việc sử dụng công nghệ số đối với môi trường.,X1,0.3333333333333333,X1,0.3333333333333333,X1,0.4970262,X1,0.4970262
+4.4_trung_cap,"Bậc 3:
+• Chỉ ra những tác động cơ bản và phổ biến của công nghệ số và việc sử dụng công nghệ số đối với môi trường.
+
+Bậc 4 (độc lập):
+• Thảo luận về các cách thức bảo vệ môi trường khỏi tác động của công nghệ số và việc sử dụng công nghệ số.",X2,0.3333333333333333,X1,0.3333333333333333,X1,0.5188262,X1,0.5188262
+4.4_nang_cao,"Bậc 5:
+• Trình bày được các cách thức khác nhau để bảo vệ môi trường khỏi tác động của công nghệ số và việc sử dụng công nghệ số.
+
+Bậc 6:
+• Chọn lựa được giải pháp phù hợp nhất để bảo vệ môi trường khỏi tác động của công nghệ số và việc sử dụng công nghệ số.",X2,0.3333333333333333,X7,0.3333333333333333,X9,0.50280905,X9,0.50280905
+4.4_chuyen_sau,"Bậc 7–8:
+• Thiết lập giải pháp cho các vấn đề mới và phức tạp; tích hợp kiến thức; đề xuất ý tưởng và quy trình mới cho lĩnh vực cụ thể.
+
+5. GIẢI QUYẾT VẤN ĐỀ
+Nhận diện nhu cầu và các vấn đề cũng như giải quyết các vấn đề và tình huống trong môi trường số. Sử dụng công cụ số để đổi mới quy trình và sản phẩm; cập nhật tiến bộ công nghệ số.",X10,0.3333333333333333,X1,0.3333333333333333,X1,0.6139359,X1,0.6139359
+5.1_co_ban,Bậc 1–2: Xác định các vấn đề kỹ thuật đơn giản khi vận hành thiết bị và sử dụng môi trường số; xác định các giải pháp đơn giản để giải quyết.,X1,0.3333333333333333,X1,0.3333333333333333,X8,0.56926775,X1,0.56926775
+5.1_trung_cap,"Bậc 3:
+• Chỉ ra các vấn đề kỹ thuật thông thường được xác định rõ ràng khi vận hành thiết bị và sử dụng môi trường số.
+• Chọn được các giải pháp phù hợp đã rõ ràng và thông thường cho chúng.
+
+Bậc 4 (độc lập):
+• Phân biệt được các vấn đề kỹ thuật khi vận hành thiết bị và sử dụng môi trường số.
+• Chọn được giải pháp cho chúng.",X1,0.3333333333333333,X1,0.3333333333333333,X7,0.6151746,X1,0.6151746
+5.1_nang_cao,"Bậc 5–6:
+• Đánh giá được các vấn đề kỹ thuật khi sử dụng môi trường số và vận hành các thiết bị số; áp dụng/giải quyết bằng giải pháp phù hợp nhất.",X1,0.3333333333333333,X1,0.3333333333333333,X7,0.6010542,X1,0.6010542
+5.1_chuyen_sau,"Bậc 7–8:
+• Tạo ra/thiết lập các giải pháp cho các vấn đề phức tạp, nhiều yếu tố ảnh hưởng, liên quan đến kỹ thuật khi vận hành thiết bị và sử dụng môi trường số; đề xuất ý tưởng và quy trình mới.",X1,0.3333333333333333,X1,0.3333333333333333,X1,0.6303567,X1,0.6303567
+5.2_co_ban,Bậc 1–2: Xác định nhu cầu cá nhân; nhận ra công cụ số đơn giản và giải pháp công nghệ có thể giải quyết nhu cầu; chọn cách đơn giản để điều chỉnh/tùy chỉnh môi trường số.,X10,0.3333333333333333,X1,0.3333333333333333,X1,0.5663098,X1,0.5663098
+5.2_trung_cap,"Bậc 3:
+• Chỉ ra được nhu cầu rõ ràng và thường xuyên.
+• Chọn được các công cụ số thông thường và giải pháp công nghệ rõ ràng để giải quyết nhu cầu.
+• Chọn cách thông thường để điều chỉnh, tùy chỉnh môi trường số theo nhu cầu.
+
+Bậc 4 (độc lập):
+• Giải thích nhu cầu; lựa chọn công cụ số/giải pháp công nghệ có thể giải quyết nhu cầu; chọn điều chỉnh, tùy chỉnh môi trường số theo nhu cầu.",X10,0.3333333333333333,X1,0.3333333333333333,X7,0.5945148,X7,0.5945148
+5.2_nang_cao,"Bậc 5–6:
+• Đánh giá/Quyết định các cách/giải pháp phù hợp nhất; áp dụng và sử dụng các cách khác nhau để điều chỉnh, tùy chỉnh môi trường số theo nhu cầu.",X2,0.3333333333333333,X6,0.3333333333333333,X6,0.56502086,X6,0.56502086
+5.2_chuyen_sau,"Bậc 7–8:
+• Tạo ra giải pháp cho vấn đề phức tạp bằng cách sử dụng công cụ số và giải pháp công nghệ; đồng thời điều chỉnh/tùy chỉnh môi trường số theo nhu cầu. Đề xuất ý tưởng/quy trình mới.",X11,0.3333333333333333,X13,0.3333333333333333,X13,0.60963273,X13,0.60963273
+5.3_co_ban,Bậc 1–2: Xác định được công cụ/công nghệ số đơn giản để tạo ra kiến thức/đổi mới quy trình/sản phẩm; thể hiện quan tâm và tham gia vào quá trình xử lý nhận thức để hiểu và giải quyết vấn đề đơn giản.,X10,0.3333333333333333,X1,0.3333333333333333,X8,0.6009636,X8,0.6009636
+5.3_trung_cap,"Bậc 3–4:
+• Chọn được công cụ/công nghệ số dùng để tạo kiến thức và đổi mới; gắn kết cá nhân và tập thể vào quá trình tư duy nhận thức để hiểu, giải quyết các vấn đề mang tính khái niệm và tình huống rõ ràng.",X10,0.3333333333333333,X1,0.3333333333333333,X6,0.59903044,X6,0.59903044
+5.3_nang_cao,"Bậc 5–6:
+• Áp dụng/Điều chỉnh công cụ, công nghệ số phù hợp nhất để tạo kiến thức/đổi mới quy trình/sản phẩm; giải quyết vấn đề khái niệm và tình huống có vấn đề trong môi trường số.",X7,0.3333333333333333,X3,0.3333333333333333,X3,0.632361,X3,0.632361
+5.3_chuyen_sau,"Bậc 7–8:
+• Tạo ra giải pháp cho vấn đề phức tạp ở một số khía cạnh bằng cách sử dụng công cụ/công nghệ số; tích hợp kiến thức để hướng dẫn người khác sáng tạo; đề xuất ý tưởng/quy trình mới.",X1,0.3333333333333333,X10,0.3333333333333333,X10,0.5918197,X10,0.5918197
+5.4_co_ban,Bậc 1–2: Nhận ra năng lực số cần cải thiện/cập nhật; xác định nơi tìm cơ hội phát triển bản thân và cập nhật sự phát triển số.,X1,0.3333333333333333,X1,0.3333333333333333,X7,0.48929414,X1,0.48929414
+5.4_trung_cap,"Bậc 3–4:
+• Giải thích/Thảo luận lĩnh vực năng lực số cần cải thiện/cập nhật; chỉ ra cơ hội hỗ trợ người khác; xác định nơi tìm cơ hội phát triển và cập nhật.",X3,0.3333333333333333,X1,0.3333333333333333,X1,0.49001846,X1,0.49001846
+5.4_nang_cao,"Bậc 5–6:
+• Chứng minh/Quyết định các cách thích hợp nhất để cải thiện/cập nhật năng lực số; đánh giá sự phát triển năng lực số; lựa chọn cơ hội thích hợp nhất để phát triển và cập nhật phát triển mới.
+
+
+6. ỨNG DỤNG TRÍ TUỆ NHÂN TẠO
+Có kiến thức và kỹ năng cho phép người học hiểu, đánh giá và sử dụng các hệ thống và công cụ AI một cách an toàn, hiệu quả và có trách nhiệm.",X2,0.3333333333333333,X1,0.3333333333333333,X7,0.60054266,X7,0.60054266
+6.1_co_ban,"Bậc 1:
+• Xác định được các khái niệm cơ bản của AI.
+• Nhớ lại được các ứng dụng đơn giản của AI trong cuộc sống hằng ngày.
+
+Bậc 2:
+• Giải thích được nguyên tắc hoạt động cơ bản của AI.
+• Diễn giải được các thuật ngữ và khái niệm liên quan đến AI.",X2,0.3333333333333333,X1,0.3333333333333333,X1,0.5638409,X1,0.5638409
+6.1_trung_cap,"Bậc 3:
+• Áp dụng được các nguyên tắc cơ bản của AI để giải quyết vấn đề đơn giản.
+• Thực hiện được các thao tác cơ bản trên các công cụ AI.
+
+Bậc 4 (độc lập):
+• Phân tích được cách AI hoạt động trong các ứng dụng cụ thể.
+• So sánh được các hệ thống AI khác nhau và cách chúng xử lý dữ liệu.",X10,0.3333333333333333,X16,0.3333333333333333,X8,0.59593505,X8,0.59593505
+6.1_nang_cao,"Bậc 5:
+• Đánh giá được hiệu quả của các hệ thống AI trong việc giải quyết các vấn đề cụ thể.
+• Kiểm tra được các giới hạn và tiềm năng của AI trong các lĩnh vực khác nhau.
+
+Bậc 6:
+• Tổng hợp được kiến thức để đề xuất cải tiến cho các hệ thống AI.
+• Thiết kế được các giải pháp AI sáng tạo cho các vấn đề phức tạp.",X10,0.3333333333333333,X14,0.3333333333333333,X14,0.569742,X14,0.569742
+6.1_chuyen_sau,"Bậc 7:
+• Phát triển được các hệ thống AI tiên tiến và tùy chỉnh theo nhu cầu cụ thể.
+• Tổ chức được việc triển khai các dự án ứng dụng AI có tính phức tạp.
+
+Bậc 8:
+• Nghiên cứu và cập nhật được các lý thuyết mới về AI.
+• Đánh giá và xây dựng được chiến lược dài hạn cho việc ứng dụng AI trong tổ chức.",X10,0.3333333333333333,X16,0.3333333333333333,X16,0.55534333,X16,0.55534333
+6.2_co_ban,"Bậc 1:
+• Nhận diện được các công cụ AI đơn giản.
+• Thực hiện được thao tác cơ bản với các công cụ AI.
+• Nhận thức được cơ bản về các vấn đề đạo đức và pháp lý liên quan đến AI.
+
+Bậc 2:
+• Áp dụng được các công cụ AI để giải quyết vấn đề đơn giản.
+• Tương tác được với các hệ thống AI cơ bản.
+• Tuân thủ các quy định pháp luật cơ bản khi sử dụng AI.",X2,0.3333333333333333,X1,0.3333333333333333,X16,0.55791825,X16,0.55791825
+6.2_trung_cap,"Bậc 3:
+• Sử dụng được các công cụ AI trong công việc và học tập hằng ngày.
+• Thực hành được các kỹ năng sử dụng AI thông qua các bài tập và dự án nhỏ.
+• Xem xét các khía cạnh đạo đức khi sử dụng AI, bảo đảm không vi phạm quyền riêng tư và bảo mật dữ liệu.
+
+Bậc 4 (độc lập):
+• Tối ưu hóa việc sử dụng các công cụ AI để đạt hiệu quả cao hơn.
+• Quản lý được việc triển khai các công cụ AI trong các dự án nhỏ.
+• Bảo vệ được dữ liệu cá nhân và tuân thủ các quy định pháp luật về bảo mật thông tin khi sử dụng AI.",X3,0.3333333333333333,X1,0.3333333333333333,X1,0.53368676,X1,0.53368676
+6.2_nang_cao,"Bậc 5:
+• Phát triển được các ứng dụng AI tùy chỉnh để giải quyết các vấn đề cụ thể.
+• Điều chỉnh được hệ thống AI để phù hợp với nhu cầu cụ thể.
+• Đánh giá và giảm thiểu được các rủi ro đạo đức và pháp lý liên quan đến việc sử dụng AI.
+
+Bậc 6:
+• Tích hợp được các công cụ AI vào quy trình làm việc hiện có.
+• Giám sát và bảo đảm được các hệ thống AI hoạt động đúng cách và hiệu quả.
+• Chịu trách nhiệm về các quyết định và kết quả do hệ thống AI đưa ra, bảo đảm tuân thủ quy định pháp luật và chuẩn mực đạo đức.",X1,0.3333333333333333,X16,0.3333333333333333,X6,0.5522252,X6,0.5522252
+6.2_chuyen_sau,"Bậc 7:
+• Đổi mới và tạo ra được các ứng dụng AI mới và tiên tiến.
+• Đào tạo người khác về cách sử dụng AI hiệu quả.
+• Lãnh đạo được việc sử dụng AI trong tổ chức một cách có trách nhiệm và đạo đức.
+
+Bậc 8:
+• Xây dựng được chiến lược dài hạn cho việc ứng dụng AI trong tổ chức.
+• Lãnh đạo và quản lý được các dự án ứng dụng AI có phức tạp cao.
+• Bảo đảm mọi hoạt động liên quan đến AI trong tổ chức đều tuân thủ các quy định pháp luật và tiêu chuẩn đạo đức.",X13,0.3333333333333333,X13,0.3333333333333333,X16,0.48470363,X13,0.48470363
+6.3_co_ban,"Bậc 1:
+• Nhận diện được các yếu tố cơ bản của hệ thống AI cần được đánh giá.
+• Mô tả được các chức năng chính của hệ thống AI.
+
+Bậc 2:
+• Giải thích được cách thức hoạt động của các hệ thống AI đơn giản.
+• Tóm tắt được các đặc điểm và ứng dụng của hệ thống AI.",X1,0.3333333333333333,X1,0.3333333333333333,X14,0.56717426,X1,0.56717426
+6.3_trung_cap,"Bậc 3:
+• Phân tích được hiệu quả của hệ thống AI trong việc giải quyết các vấn đề cụ thể.
+• So sánh được hiệu suất của các hệ thống AI khác nhau.
+
+Bậc 4 (độc lập):
+• Đánh giá được độ chính xác và tin cậy của các hệ thống AI.
+• Xem xét được các kết quả và đưa ra nhận xét về hiệu quả của hệ thống AI.",X1,0.3333333333333333,X1,0.3333333333333333,X1,0.5094603,X1,0.5094603
+6.3_nang_cao,"Bậc 5:
+• Phê phán được các khía cạnh kỹ thuật và đạo đức của hệ thống AI.
+• Kiểm tra và xác minh được tính chính xác của các quyết định do hệ thống AI đưa ra.
+
+Bậc 6:
+• Đưa ra được khuyến nghị cải tiến cho hệ thống AI dựa trên kết quả đánh giá.
+• Phát triển được các tiêu chuẩn và hướng dẫn đánh giá hệ thống AI.",X1,0.3333333333333333,X16,0.3333333333333333,X8,0.5369658,X8,0.5369658
+6.3_chuyen_sau,"Bậc 7:
+• Đánh giá được chiến lược ứng dụng AI trong tổ chức và đưa ra kế hoạch dài hạn.
+• Thẩm định và xác nhận được hiệu quả của các hệ thống AI phức tạp.
+
+Bậc 8:
+• Nghiên cứu và phát triển được các phương pháp đánh giá mới cho hệ thống AI.
+• Lãnh đạo được các dự án đánh giá hệ thống AI và đưa ra các báo cáo chi tiết.",X1,0.3333333333333333,X13,0.3333333333333333,X8,0.5666429,X8,0.5666429

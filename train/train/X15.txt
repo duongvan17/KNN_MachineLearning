@@ -1,0 +1,22 @@
+Bài 15 – Thuật toán tìm kiếm nhị phân
+1) Khái niệm & mục đích
+•	Tìm kiếm nhị phân (binary search) là cách tìm một giá trị trong danh sách đã được sắp xếp (tăng dần theo số hoặc theo ABC).
+•	Ý tưởng: chia đôi – so sánh – loại bỏ một nửa vùng đang xét, lặp lại đến khi tìm thấy hoặc hết dữ liệu.
+2) Điều kiện áp dụng
+•	Bắt buộc danh sách phải sắp xếp trước. Nếu chưa sắp xếp, phải sắp xếp rồi mới dùng nhị phân; nếu không, chỉ tìm tuần tự.
+3) Thuật toán (mô tả tự nhiên, không bảng)
+1.	Đặt vùng tìm kiếm là toàn bộ danh sách.
+2.	Nếu vùng rỗng → không tìm thấy, kết thúc.
+3.	Lấy phần tử giữa của vùng.
+4.	So sánh phần tử giữa với giá trị cần tìm:
+o	Bằng nhau → tìm thấy, kết thúc.
+o	Nhỏ hơn giá trị cần tìm → loại nửa trước, giữ nửa sau làm vùng mới.
+o	Lớn hơn → loại nửa sau, giữ nửa trước làm vùng mới.
+5.	Quay lại bước 2.
+Lưu ý: khi đã so sánh phần tử giữa thì “nửa trước/nửa sau” không bao gồm phần tử giữa đó.
+4) Đặc điểm – so sánh
+•	Tốc độ: rất nhanh với danh sách lớn; số lần so sánh tăng theo log₂(n) (độ phức tạp ~ O(log n)), ít hơn nhiều so với tìm tuần tự O(n).
+•	Ưu điểm: ít bước, hiệu quả cao trên dữ liệu lớn, dễ cài đặt.
+•	Hạn chế: chỉ dùng khi dữ liệu đã sắp xếp; dữ liệu thay đổi thường xuyên có thể phải sắp xếp lại.
+5) Kết luận ngắn
+Tìm kiếm nhị phân = chia đôi liên tiếp vùng tìm kiếm trên danh sách đã sắp xếp → giúp tìm nhanh và hiệu quả hơn hẳn so với tìm tuần tự.

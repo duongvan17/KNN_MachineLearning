@@ -1,0 +1,34 @@
+Bài 14 – Thuật toán tìm kiếm tuần tự 
+1) Bối cảnh – vấn đề cần giải quyết
+•	Cần tìm thông tin (ví dụ: địa chỉ khách hàng) trong một danh sách ghi theo thứ tự bất kỳ.
+•	Khi chưa biết phần tử ở đâu, ta phải kiểm tra lần lượt các mục trong danh sách.
+2) Khái niệm “tìm kiếm tuần tự”
+•	Là cách tìm từ đầu đến cuối danh sách, so sánh từng phần tử với giá trị cần tìm.
+•	Nếu gặp phần tử khớp → trả kết quả “tìm thấy” và thông tin đi kèm.
+•	Nếu kiểm tra hết mà vẫn không trùng → kết luận “không tìm thấy”.
+3) Ý tưởng/chiến lược hoạt động
+•	Bắt đầu ở mục đầu tiên.
+•	So sánh tên cần tìm với mục đang xét.
+•	Đúng → xuất thông tin (ví dụ địa chỉ), kết thúc.
+•	Sai → hỏi “đã hết danh sách chưa?”
+o	Chưa hết → chuyển sang mục kế tiếp và lặp lại.
+o	Hết rồi → không tìm thấy, kết thúc.
+4) Mô tả bằng ngôn ngữ tự nhiên (các bước)
+1.	Xét phần tử đầu tiên trong danh sách.
+2.	Nếu phần tử này đúng yêu cầu → trả lời “tìm thấy”, đưa ra thông tin, kết thúc.
+3.	Nếu chưa đúng → kiểm tra đã đến cuối danh sách chưa.
+4.	Nếu chưa đến cuối → chuyển sang phần tử tiếp theo, quay lại bước 2.
+5.	Nếu đã đến cuối vẫn không có phần tử nào đúng → trả lời “không tìm thấy”, kết thúc.
+5) Minh hoạ thực tế
+•	Danh sách khách hàng gồm cột Họ tên và Địa chỉ.
+•	Nhiệm vụ: tìm địa chỉ của người có tên “Thanh Trúc”.
+•	Thực hiện so sánh lần lượt từng hàng: Nguyễn An → Trần Bình → … → Thanh Trúc → trùng khớp → ghi ra địa chỉ, dừng.
+6) Nhận xét – đặc điểm
+•	Dễ hiểu, dễ triển khai, không cần sắp xếp trước.
+•	Hiệu quả phụ thuộc độ dài danh sách: danh sách càng dài thì thời gian tìm có thể càng lâu (xấu nhất phải xem hết danh sách).
+•	Phù hợp khi dữ liệu không quá lớn hoặc không có khoá sắp xếp.
+7) Vận dụng
+•	Tìm tên nước trong một danh sách nước cho trước; điền “tìm thấy/chưa thấy” qua từng lượt kiểm tra.
+•	Ứng dụng tương tự để dò tìm tên sách trong giá sách của em.
+Tóm tắt một câu:
+Tìm kiếm tuần tự là thuật toán duyệt từng phần tử từ đầu đến cuối danh sách, hễ gặp phần tử khớp thì trả kết quả và dừng; nếu duyệt hết vẫn không khớp thì kết luận không tìm thấy.
